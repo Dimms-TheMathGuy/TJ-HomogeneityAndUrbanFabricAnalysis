@@ -1,0 +1,40 @@
+platform_id,halte_name,kml_file,kml_folder,kml_placemark,lat,lon,alt_m,inferred,method,status_perbaikan
+P001,Pasar Rumput,GoTo Research.kml,Pasar rumput,Pasar Rumput platform,-6.20713534,106.84113647,10.25,1,KML Point,cocok_excel_kml
+P002,Pedongkelan,GoTo Research.kml,Pendongkelan,Pendongkelan Platform,-6.1680054,106.8825162,2.09,1,KML Point,cocok_excel_kml
+P003,Penjaringan,GoTo Research.kml,Penjaringan,Penjaringan Platform,-6.12634872,106.7920277,-0.51,1,KML Point,cocok_excel_kml
+P004,Permata Hijau,GoTo Research.kml,Permata Hijau,Permata Hijau Platform,-6.22141881,106.78319524,13.87,1,KML Point,cocok_excel_kml
+P005,Petukangan D'Masiv,GoTo Research.kml,Petukangan D'Masiv,Petukangan D'Masiv Platform Barat,-6.23641589,106.74746633,15.87,1,KML Point,cocok_excel_kml
+P006,Petukangan D'Masiv,GoTo Research.kml,Petukangan D'Masiv,Petukangan D'Masiv Platform Timur,-6.23649373,106.74801493,16.55,1,KML Point,cocok_excel_kml
+P007,Pulo Nangka,GoTo Research.kml,Pulo Nangka,Pulo Nangka Platform,-6.1546263,106.73817066,4.7,1,KML Point,cocok_excel_kml
+P008,Rasuna Said,GoTo Research.kml,Rasuna Said,Rasuna Said Platform,-6.22153279,106.83221713,16.08,1,KML Point,cocok_excel_kml
+P009,Rawamangun,GoTo Research.kml,Rawamangun,Rawamangun Platform,-6.19289423,106.8802255,6.49,1,KML Point,cocok_excel_kml
+P010,Salemba,GoTo Research.kml,Salemba,Salemba Platform,-6.19351702,106.84897844,7.83,1,KML Point,cocok_excel_kml
+P011,Senayan Bank DKI,GoTo Research.kml,Senayan Bank DKI,Senayan Bank DKI Platform,-6.2242566,106.80575447,12.15,1,KML Point,cocok_excel_kml
+P012,Simpang Ragunan Ar-Raudhah,GoTo Research.kml,Simpang Ragunan Ar-Raudhah,Simpang Ragunan Ar-Raudhah Platform,-6.29456915,106.82214783,40.14,1,KML Point,cocok_excel_kml
+P013,Sunter Kelapa Gading,GoTo Research.kml,Sunter Kelapa Gading,Sunter Kelapa Gading Platform,-6.14275254,106.89065699,1.4,1,KML Point,cocok_excel_kml
+P014,Tanjung Duren Arah Timur,GoTo Research.kml,Tanjung Duren,Tanjung Duren Platform Timur,-6.17585142,106.79311267,7.0,1,KML Point,cocok_excel_kml
+P015,Tanjung Duren Arah Barat,GoTo Research.kml,Tanjung Duren,Tanjung Duren Platform Barat,-6.17549861,106.79219053,2.82,1,KML Point,cocok_excel_kml
+P016,Tarakan,GoTo Research.kml,Halte Tarakan,Tarakan Platform,-6.17114471,106.81017545,2.14,1,KML Point,cocok_excel_kml
+P017,Underpass Lebak Bulus,GoTo Research.kml,Lebak Bulus,Lebak Bulus Platform,-6.28686628,106.77989067,35.76,1,KML Point,cocok_excel_kml
+P018,Walikota Jakarta Timur,GoTo Research.kml,Walikota Jakarta Timur,Walikota Jakarta Timur Platform,-6.21252528,106.94529273,7.58,1,KML Point,cocok_excel_kml
+P019,Warung Jati,GoTo Research.kml,Warung Jati,Warung Jati Platform,-6.26239358,106.82981541,25.91,1,KML Point,cocok_excel_kml
+P020,Cililitan,MRH Research.kml,Halte Cililitan,Cililitan Platform,-6.26241609,106.86639379,26.23,1,before centroid,cocok_excel_kml
+P021,Denpasar Arah Barat,MRH Research.kml,Halte Denpasar,Denpasar Barat (Platform via ramp utama),-6.23341086,106.82193541,15.0,1,sv_image,cocok_excel_kml
+P022,Denpasar Arah Timur,MRH Research.kml,Halte Denpasar,Denpasar Timur (Platform via ramp utama),-6.2326988,106.82171079,13.82,1,sv_image,cocok_excel_kml
+P023,Duri Kepa,MRH Research.kml,Halte Duri Kepa,Duri Kepa Platform,-6.18526225,106.76842527,9.18,1,KML Point,cocok_excel_kml
+P024,Gelanggang Remaja,MRH Research.kml,Halte Gelanggang Remaja,Gelanggang Remaja Platform,-6.23539172,106.86791283,20.06,1,KML Point,cocok_excel_kml
+P025,Jelambar,MRH Research.kml,Halte Jelambar,Jelambar Platform,-6.16657921,106.78669487,0.8,1,KML Point,cocok_excel_kml
+P026,Jembatan Besi,MRH Research.kml,Halte Jembatan Besi,Jembatan Besi Platform,-6.15206907,106.79494097,1.6,1,KML Point,cocok_excel_kml
+P027,Jembatan Item,MRH Research.kml,Halte Jembatan Item,Jembatan Item Platform,-6.13087209,106.85515138,0.59,1,KML Point,cocok_excel_kml
+P028,Jembatan Merah,MRH Research.kml,Halte Jembatan Merah,Jembatan Merah Platform,-6.1467036,106.83426349,2.16,1,KML Point,cocok_excel_kml
+P029,Juanda,MRH Research.kml,Halte Juanda,Juanda Platform,-6.16810067,106.8303866,2.28,1,KML Point,cocok_excel_kml
+P030,Kalideres,MRH Research.kml,Halte Kalideres (Dalam Terminal Kalideres,kalideres Platform,-6.15445708,106.70592882,5.57,1,KML Point,cocok_excel_kml
+P031,Karet,MRH Research.kml,Halte Karet Sudirman,Karet Sudirman Platform,-6.21256879,106.81998031,12.05,1,KML Point,cocok_excel_kml
+P032,Kemayoran,MRH Research.kml,Halte Kemayoran,Kemayoran Platform,-6.15811478,106.85137831,0.1,1,KML Point,cocok_excel_kml
+P033,Makasar,MRH Research.kml,Halte Makasar,Makasar Platform,-6.29013764,106.88110423,30.04,1,KML Point,cocok_excel_kml
+P034,Mambo,MRH Research.kml,Halte Mambo,Mambo Platform,-6.11012558,106.89246048,1.25,1,KML Point,cocok_excel_kml
+P035,Mangga Dua Raya,MRH Research.kml,Halte Mangga Dua Raya,Mangga Dua Raya Platform,-6.13760443,106.81789062,-0.45,1,Dipulihkan dari MRH Research.kml (terlewat saat salin ke Excel),dipulihkan_dari_kml
+P036,Pasar Cempaka Putih,MRH Research.kml,Halte Pasar Cempaka Putih,Pasar Cempaka Putih Platform,-6.17235848,106.86241132,5.14,1,Dipulihkan dari MRH Research.kml (terlewat saat salin ke Excel),dipulihkan_dari_kml
+P037,Pasar Enjo,MRH Research.kml,Halte Pasar Enjo,Pasar Enjo Platform,-6.21487195,106.87831802,14.34,1,Dipulihkan dari MRH Research.kml (terlewat saat salin ke Excel),dipulihkan_dari_kml
+P021_tangga,Denpasar Arah Barat (via tangga belakang),MRH Research.kml,Halte Denpasar,Denpasar Barat (Platform via tangga belakang),-6.23320698,106.82173752,14.18,1,Titik platform skenario 2 (tangga belakang) di MRH Research.kml,titik_skenario2_kml
+P022_tangga,Denpasar Arah Timur (via tangga belakang),MRH Research.kml,Halte Denpasar,Denpasar Timur (Platform via tangga belakang),-6.2328487,106.82185317,14.02,1,Titik platform skenario 2 (tangga belakang) di MRH Research.kml,titik_skenario2_kml

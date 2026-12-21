@@ -1,0 +1,2 @@
+source: branch origin/data-final, commit 8380ead, copied 2026-11-30
+poi_overpass_5min.csv: density/out/poi_overpass_5min.csv from the same commit 8380ead, copied 2026-12-03 (POI inside isochrone, Villyan v3 main setting)

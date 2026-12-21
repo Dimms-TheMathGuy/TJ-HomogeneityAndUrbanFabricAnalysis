@@ -1,0 +1,2180 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1ElCtGvRlAsuw7Uyii5_EVV3ZlG8G8Y23">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>GoTo Research</name>
+	<gx:CascadingStyle kml:id="__managed_style_17513B609E42CC473E07_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_17513B609E42CC473E07_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0F082A5EC042CC473E07_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0F082A5EC042CC473E07_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0E9F4112FC42CC473E04_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_17513B609E42CC473E07">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_17513B609E42CC473E07_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_17513B609E42CC473E07_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0F082A5EC042CC473E07">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0E9F4112FC42CC473E04_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0E9F4112FC42CC473E04">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="0F143BFE1C42131B9856">
+		<name>Pasar Rumput arah timur</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8413377588858</longitude>
+			<latitude>-6.20716921531652</latitude>
+			<altitude>7.175825547512574</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>82.92436882059519</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.8413052317762,-6.207061359530118,5.713827826012697</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09797D68DB42131CBEDC">
+		<name>Pasar Rumput arah timur jarak</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8413653148955</longitude>
+			<latitude>-6.207141303988491</latitude>
+			<altitude>6.403698035284076</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>83.69648998246703</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+		<LineString>
+			<coordinates>
+				106.841312158636,-6.207045767022112,0 106.8415262368895,-6.207119477023574,0 106.8415226971623,-6.207136950750181,0 106.8414114981893,-6.207098504156552,0 106.8413056932247,-6.207059772431398,0 106.8412727757195,-6.207155670577911,0 106.8415370489784,-6.207248725065053,0 106.8415316487391,-6.207265385146458,0 106.8413320249999,-6.207205219797926,0 106.8411360751646,-6.207138611282849,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0BA6F839BE42130C726C">
+		<name>Pasar Rumput arah barat</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.841193252301</longitude>
+			<latitude>-6.207229965769252</latitude>
+			<altitude>9.538240147515788</altitude>
+			<heading>197.1166984333664</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>34.59637396515063</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.841200611734,-6.207270749448418,9.484911728104494</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="00BD8FFE1D42130F5824">
+		<name>Pasar Rumput arah barat jalur</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8412403667406</longitude>
+			<latitude>-6.207228463160005</latitude>
+			<altitude>9.047244178027114</altitude>
+			<heading>197.1166809295358</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>91.34257141286071</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+		<LineString>
+			<coordinates>
+				106.8411995333753,-6.207276362097429,0 106.8409165824435,-6.207182692350315,0 106.8409194591387,-6.207168038725052,0 106.8412411567018,-6.207268268951039,0 106.8412742908494,-6.207152408218725,0 106.8415379726623,-6.207247590594697,0 106.8415311619394,-6.207265595378346,0 106.8411367966293,-6.207137480452693,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="045E0064C042134BA84C">
+		<name>Pedongkelan arah barat</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8824735235235</longitude>
+			<latitude>-6.167859680529225</latitude>
+			<altitude>2.087820924154478</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>144.4715857884876</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.8822895383012,-6.168078918896168,2.076522909696834</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0546BF360A42134C6D23">
+		<name>Pedongkelan arah barat jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8824735235235</longitude>
+			<latitude>-6.167859680529225</latitude>
+			<altitude>2.087820924154478</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>144.4715857884876</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+		<LineString>
+			<coordinates>
+				106.8822895341473,-6.168076266369802,0 106.8820623151608,-6.167939678067118,0 106.8823019903288,-6.168094893164108,0 106.882419611373,-6.167910622736455,0 106.8821876590121,-6.167765239430508,0 106.8821779438473,-6.167787432194949,0 106.8825140410199,-6.167998236110602,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="04BB824ED242134D9674">
+		<name>Pedongkelan arah timur</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8824904330699</longitude>
+			<latitude>-6.167769368932304</latitude>
+			<altitude>2.048152687779328</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>144.5112542497918</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.8825086804654,-6.167736201742875,2.119005198617689</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0A4787A26B42134E5F11">
+		<name>Pedongkelan arah timur jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.8824904330699</longitude>
+			<latitude>-6.167769368932304</latitude>
+			<altitude>2.048152687779328</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>144.5112542497918</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+		<LineString>
+			<coordinates>
+				106.882506911473,-6.167732617842413,0 106.8822560714773,-6.167579858002946,0 106.882267647204,-6.167563852209344,0 106.8825452116318,-6.167714021956388,0 106.882420481946,-6.16790890427882,0 106.8821840762267,-6.167768038782373,0 106.8821761416001,-6.167789313843142,0 106.8825158178951,-6.168000937040267,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0B75BCB824421393E3D4">
+		<name>Penjaringan arah utara</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7920321098727</longitude>
+			<latitude>-6.12644610646448</latitude>
+			<altitude>-0.5107673041656791</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>128.4806183070032</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.7918208316067,-6.126571045797758,-0.6017163936162995</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0402AE9B984213950454">
+		<name>Penjaringan arah utara jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7920186318729</longitude>
+			<latitude>-6.126451624531424</latitude>
+			<altitude>-0.5107654290492269</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>128.4806183070032</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<LineString>
+			<coordinates>
+				106.7918208265786,-6.126568683881898,0 106.7920427677783,-6.126541715758662,0 106.7920229891101,-6.126351192399425,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="008AE277D2421395C209">
+		<name>Penjaringan arah selatan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7920186318942</longitude>
+			<latitude>-6.126451624531424</latitude>
+			<altitude>-0.5107559975883547</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>128.4806183070032</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.7922414824259,-6.126524434228782,-0.4176046471702466</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0490C3762D4213965A54">
+		<name>Penjaringan arah selatan jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7920138842483</longitude>
+			<latitude>-6.126454771533101</latitude>
+			<altitude>-0.5107645993579413</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>128.4806298958029</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<LineString>
+			<coordinates>
+				106.7922414505532,-6.126520487178172,0 106.7920506771558,-6.126541704770159,0 106.7920317094072,-6.126346462313436,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="09CD7E6B014213AAC7B9">
+		<name>Permata Hijau arah barat</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7830348385154</longitude>
+			<latitude>-6.221312417226348</latitude>
+			<altitude>13.90543722250513</altitude>
+			<heading>0</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>146.4032648631292</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.7829929251324,-6.221529710507186,14.15692299589139</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0EC93E985D4215EAB531">
+		<name>Permata Hijau arah barat jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.783130016109</longitude>
+			<latitude>-6.221326880157683</latitude>
+			<altitude>13.9109352535056</altitude>
+			<heading>13.71016321966488</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>93.28217722648333</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<LineString>
+			<coordinates>
+				106.782989979956,-6.221538617910962,0 106.7827100478546,-6.221384069047188,0 106.7827215799274,-6.22136391551865,0 106.7830146429506,-6.221535562366086,0 106.7831108597435,-6.22135311016864,0 106.7828118903367,-6.221195248524363,0 106.7828018029031,-6.2212151948508,0 106.7831960696852,-6.221416226064631,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Placemark id="0A23CDEFBC4215ECD028">
+		<name>Permata Hijau arah timur</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7830672783777</longitude>
+			<latitude>-6.221313560355103</latitude>
+			<altitude>13.8946685906979</altitude>
+			<heading>13.71015211759427</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>118.6350058749667</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<Point>
+			<coordinates>106.7831801869806,-6.221174295418568,13.84568091238389</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0E21DA247F4215EDBA48">
+		<name>Permata Hijau arah timur jalan</name>
+		<visibility>0</visibility>
+		<LookAt>
+			<longitude>106.7830994030449</longitude>
+			<latitude>-6.221250198304046</latitude>
+			<altitude>13.74760373785204</altitude>
+			<heading>13.71014863621148</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>118.7820677429045</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+		<LineString>
+			<coordinates>
+				106.783180152638,-6.221168295301394,0 106.782898051733,-6.221021661424595,0 106.7828901148628,-6.221038368347172,0 106.783191181465,-6.221203176188446,0 106.7831137651087,-6.221358776077675,0 106.7828081049769,-6.22119265451385,0 106.7827950478163,-6.221215678612896,0 106.7831934408482,-6.221414908989083,0 
+			</coordinates>
+		</LineString>
+	</Placemark>
+	<Folder id="0652EFD8E1426E1C58F1">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Pasar rumput</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="01A72C7C1E426E1DE333">
+			<name>Pasar Rumput arah barat jalur</name>
+			<LookAt>
+				<longitude>106.8412403667406</longitude>
+				<latitude>-6.207228463160005</latitude>
+				<altitude>9.047244178027114</altitude>
+				<heading>197.1166809295358</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>91.34257141286071</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8411995333753,-6.207276362097429,0 106.8409165824435,-6.207182692350315,0 106.8409194591387,-6.207168038725052,0 106.8412411567018,-6.207268268951039,0 106.8412742908494,-6.207152408218725,0 106.8415379726623,-6.207247590594697,0 106.8415311619394,-6.207265595378346,0 106.8411367966293,-6.207137480452693,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="11253895CA426E1DE333">
+			<name>Pasar Rumput arah timur jarak</name>
+			<LookAt>
+				<longitude>106.8413653148955</longitude>
+				<latitude>-6.207141303988491</latitude>
+				<altitude>6.403698035284076</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>83.69648998246703</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.841312158636,-6.207045767022112,0 106.8415262368895,-6.207119477023574,0 106.8415226971623,-6.207136950750181,0 106.8414114981893,-6.207098504156552,0 106.8413056932247,-6.207059772431398,0 106.8412727757195,-6.207155670577911,0 106.8415370489784,-6.207248725065053,0 106.8415316487391,-6.207265385146458,0 106.8413320249999,-6.207205219797926,0 106.8411360751646,-6.207138611282849,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="2E1252EE4B426E1DE333">
+			<name>Pasar Rumput arah barat</name>
+			<LookAt>
+				<longitude>106.841193252301</longitude>
+				<latitude>-6.207229965769252</latitude>
+				<altitude>9.538240147515788</altitude>
+				<heading>197.1166984333664</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>34.59637396515063</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.841200611734,-6.207270749448418,9.484911728104494</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="3DB213949B426E1DE333">
+			<name>Pasar Rumput arah timur</name>
+			<LookAt>
+				<longitude>106.8413377588858</longitude>
+				<latitude>-6.20716921531652</latitude>
+				<altitude>7.175825547512574</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>82.92436882059519</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8413052317762,-6.207061359530118,5.713827826012697</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0E41A8DCBE426E715314">
+			<name>Pasar Rumput platform</name>
+			<LookAt>
+				<longitude>106.8411409620298</longitude>
+				<latitude>-6.207201252627559</latitude>
+				<altitude>10.11623179184534</altitude>
+				<heading>197.1167779080853</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>86.44119868185044</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8411364660319,-6.207135336773651,10.25205661384211</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="018478175D426E1EA64C">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Pendongkelan</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="070CCB4CD3426E8439C1">
+			<name>Pendongkelan Platform</name>
+			<LookAt>
+				<longitude>106.8824735225009</longitude>
+				<latitude>-6.16785968150131</latitude>
+				<altitude>2.08783035561535</altitude>
+				<heading>359.9998101906016</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.5177208000132</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8825162007967,-6.168005397498534,2.085981762406062</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0B711B5AC2426E1F10B4">
+			<name>Pedongkelan arah barat</name>
+			<LookAt>
+				<longitude>106.8824735235235</longitude>
+				<latitude>-6.167859680529225</latitude>
+				<altitude>2.087820924154478</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.4715857884876</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8822895383012,-6.168078918896168,2.076522909696834</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1473A50DB6426E1F10B4">
+			<name>Pedongkelan arah timur</name>
+			<LookAt>
+				<longitude>106.8824904330699</longitude>
+				<latitude>-6.167769368932304</latitude>
+				<altitude>2.048152687779328</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.5112542497918</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8825086804654,-6.167736201742875,2.119005198617689</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="2E403B8305426E1F10B4">
+			<name>Pedongkelan arah barat jalan</name>
+			<LookAt>
+				<longitude>106.8824735235235</longitude>
+				<latitude>-6.167859680529225</latitude>
+				<altitude>2.087820924154478</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.4715857884876</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8822895341473,-6.168076266369802,0 106.8820623151608,-6.167939678067118,0 106.8823019903288,-6.168094893164108,0 106.882419611373,-6.167910622736455,0 106.8821876590121,-6.167765239430508,0 106.8821779438473,-6.167787432194949,0 106.8825140410199,-6.167998236110602,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="32C04E36AD426E1F10B4">
+			<name>Pedongkelan arah timur jalan</name>
+			<LookAt>
+				<longitude>106.8824904330699</longitude>
+				<latitude>-6.167769368932304</latitude>
+				<altitude>2.048152687779328</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.5112542497918</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.882506911473,-6.167732617842413,0 106.8822560714773,-6.167579858002946,0 106.882267647204,-6.167563852209344,0 106.8825452116318,-6.167714021956388,0 106.882420481946,-6.16790890427882,0 106.8821840762267,-6.167768038782373,0 106.8821761416001,-6.167789313843142,0 106.8825158178951,-6.168000937040267,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+	</Folder>
+	<Folder id="0EB1C34C90426E200F94">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Penjaringan</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="031A9E1856426E2036B0">
+			<name>Penjaringan arah selatan</name>
+			<LookAt>
+				<longitude>106.7920186318942</longitude>
+				<latitude>-6.126451624531424</latitude>
+				<altitude>-0.5107559975883547</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>128.4806183070032</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7922414824259,-6.126524434228782,-0.4176046471702466</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1E65232BE1426E2036B0">
+			<name>Penjaringan arah utara jalan</name>
+			<LookAt>
+				<longitude>106.7920186318729</longitude>
+				<latitude>-6.126451624531424</latitude>
+				<altitude>-0.5107654290492269</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>128.4806183070032</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7918208265786,-6.126568683881898,0 106.7920427677783,-6.126541715758662,0 106.7920229891101,-6.126351192399425,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="2787E1CA10426E2036B0">
+			<name>Penjaringan arah selatan jalan</name>
+			<LookAt>
+				<longitude>106.7920138842483</longitude>
+				<latitude>-6.126454771533101</latitude>
+				<altitude>-0.5107645993579413</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>128.4806298958029</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7922414505532,-6.126520487178172,0 106.7920506771558,-6.126541704770159,0 106.7920317094072,-6.126346462313436,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="341F887D70426E2036B0">
+			<name>Penjaringan arah utara</name>
+			<LookAt>
+				<longitude>106.7920321098727</longitude>
+				<latitude>-6.12644610646448</latitude>
+				<altitude>-0.5107673041656791</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>128.4806183070032</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7918208316067,-6.126571045797758,-0.6017163936162995</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0E8372F873426E85CFC8">
+			<name>Penjaringan Platform</name>
+			<LookAt>
+				<longitude>106.7920524859342</longitude>
+				<latitude>-6.126354953889706</latitude>
+				<altitude>-0.5107697960688329</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>52.73712173125206</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7920277007934,-6.126348722793822,-0.5107619801364316</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0DEED9455D426E2D9DF6">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Permata Hijau</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0B542469DE426E2DFDB4">
+			<name>Permata Hijau arah barat</name>
+			<LookAt>
+				<longitude>106.7830348385154</longitude>
+				<latitude>-6.221312417226348</latitude>
+				<altitude>13.90543722250513</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>146.4032648631292</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7829929251324,-6.221529710507186,14.15692299589139</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="1D3E164120426E2DFDB4">
+			<name>Permata Hijau arah timur</name>
+			<LookAt>
+				<longitude>106.7830672783777</longitude>
+				<latitude>-6.221313560355103</latitude>
+				<altitude>13.8946685906979</altitude>
+				<heading>13.71015211759427</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>118.6350058749667</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7831801869806,-6.221174295418568,13.84568091238389</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="283EBD8E14426E2DFDB4">
+			<name>Permata Hijau arah timur jalan</name>
+			<LookAt>
+				<longitude>106.7830994030449</longitude>
+				<latitude>-6.221250198304046</latitude>
+				<altitude>13.74760373785204</altitude>
+				<heading>13.71014863621148</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>118.7820677429045</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.783180152638,-6.221168295301394,0 106.782898051733,-6.221021661424595,0 106.7828901148628,-6.221038368347172,0 106.783191181465,-6.221203176188446,0 106.7831137651087,-6.221358776077675,0 106.7828081049769,-6.22119265451385,0 106.7827950478163,-6.221215678612896,0 106.7831934408482,-6.221414908989083,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="343B7F2587426E2DFDB4">
+			<name>Permata Hijau arah barat jalan</name>
+			<LookAt>
+				<longitude>106.783130016109</longitude>
+				<latitude>-6.221326880157683</latitude>
+				<altitude>13.9109352535056</altitude>
+				<heading>13.71016321966488</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>93.28217722648333</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.782989979956,-6.221538617910962,0 106.7827100478546,-6.221384069047188,0 106.7827215799274,-6.22136391551865,0 106.7830146429506,-6.221535562366086,0 106.7831108597435,-6.22135311016864,0 106.7828118903367,-6.221195248524363,0 106.7828018029031,-6.2212151948508,0 106.7831960696852,-6.221416226064631,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="086AC2832D426E8629FF">
+			<name>Permata Hijau Platform</name>
+			<LookAt>
+				<longitude>106.7831983767847</longitude>
+				<latitude>-6.221402859704933</latitude>
+				<altitude>13.84069625587256</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00005994934729</gx:fovy>
+				<range>105.6695610923089</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7831952369451,-6.22141881319677,13.87053596078971</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="05604C8DBC426E39F10C">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Warung Jati</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0CD6AB11F142187AF937">
+			<name>Warung Jati arah timur jalan</name>
+			<LookAt>
+				<longitude>106.8298819516138</longitude>
+				<latitude>-6.262348071865765</latitude>
+				<altitude>25.80435503501293</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>84.06264390275282</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8299252961682,-6.262320465898541,0 106.8298568442231,-6.262268567829719,0 106.8298666869133,-6.262259859107169,0 106.829954397798,-6.262319937373482,0 106.8298759729116,-6.262412411717066,0 106.829930288922,-6.262464687748512,0 106.8299208817292,-6.262479748191367,0 106.8298143747979,-6.262394655833723,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="06060ECD7242187AB9D0">
+			<name>Warung Jati arah timur</name>
+			<LookAt>
+				<longitude>106.8298819516138</longitude>
+				<latitude>-6.262348071865765</latitude>
+				<altitude>25.80435503501293</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>84.06264390275282</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8299154194109,-6.262323056323943,25.73813679491199</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0A05C7CE0E42186800F0">
+			<name>Warung Jati arah barat jalan</name>
+			<LookAt>
+				<longitude>106.8298409482922</longitude>
+				<latitude>-6.262379954528825</latitude>
+				<altitude>25.82333097867665</altitude>
+				<heading>124.6347532220251</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>120.2328116308308</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8298010811243,-6.262513877598127,0 106.8298553092152,-6.262553322228401,0 106.8298469116198,-6.262565475777282,0 106.8297887007853,-6.26252241063345,0 106.8298785783098,-6.262410693139633,0 106.8299302865779,-6.262460548788365,0 106.8299205276309,-6.262473356924675,0 106.8298221146589,-6.262393443302755,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0D905D605F42185435D8">
+			<name>Warung Jati arah barat</name>
+			<LookAt>
+				<longitude>106.829858752358</longitude>
+				<latitude>-6.262470717697047</latitude>
+				<altitude>25.34103443902678</altitude>
+				<heading>124.6347492069098</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>99.84681504834953</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.829813986663,-6.262519470471646,25.01957487921597</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0153B4B619426E8696FC">
+			<name>Warung Jati Platform</name>
+			<LookAt>
+				<longitude>106.829883636142</longitude>
+				<latitude>-6.26240901297014</latitude>
+				<altitude>25.55707187645433</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>30.00000000004681</gx:fovy>
+				<range>66.56443134050278</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8298154079668,-6.262393579331109,25.90887276277254</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="02C2147111426E3BE7D1">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Walikota Jakarta Timur</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0C3A13DDA442183783FE">
+			<name>Walikota Jakarta Timur arah timur jalan</name>
+			<LookAt>
+				<longitude>106.9451600742287</longitude>
+				<latitude>-6.212432074202868</latitude>
+				<altitude>8.175703801468703</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999394</gx:fovy>
+				<range>95.74473342006058</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.9452439430324,-6.212341144648686,0 106.944955254362,-6.212340636338526,0 106.944954659983,-6.212357949877126,0 106.9452623220151,-6.212363047205913,0 106.9452607363523,-6.21254867605882,0 106.9449506923743,-6.212536888381607,0 106.9449505550458,-6.212519230414539,0 106.9452934330518,-6.212520359535382,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="03AC68FE884218373808">
+			<name>Walikota Jakarta Timur arah timur</name>
+			<LookAt>
+				<longitude>106.9451600742287</longitude>
+				<latitude>-6.212432074202868</latitude>
+				<altitude>8.175703801468703</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999394</gx:fovy>
+				<range>95.74473342006058</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.9452440022374,-6.212348639053503,9.084521140847615</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="07EB9141444218366259">
+			<name>Walikota Jakarta Timur arah barat jalan</name>
+			<LookAt>
+				<longitude>106.9451482532074</longitude>
+				<latitude>-6.212571330796521</latitude>
+				<altitude>8.153853317723057</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999394</gx:fovy>
+				<range>95.76658410185701</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.945135448136,-6.212695584248876,0 106.9448477261248,-6.212698246509753,0 106.9448473809124,-6.212714694114985,0 106.945163139059,-6.212720810276233,0 106.9451621361501,-6.212539323253481,0 106.9449486386764,-6.212536822618126,0 106.9449480254987,-6.212519547272176,0 106.9452100548829,-6.212522826529528,0 106.9452863354707,-6.212523802429301,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0ADB6B0517421832BA34">
+			<name>Walikota Jakarta Timur arah barat</name>
+			<LookAt>
+				<longitude>106.9450514541237</longitude>
+				<latitude>-6.212553680948093</latitude>
+				<altitude>8.221069729489983</altitude>
+				<heading>268.3529473062683</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999393897627</gx:fovy>
+				<range>95.69471036624236</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.945134211292,-6.212695684732435,8.426519822302566</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BBBC34DE7426E8D52EE">
+			<name>Walikota Jakarta Timur Platform</name>
+			<LookAt>
+				<longitude>106.9453401904143</longitude>
+				<latitude>-6.212543874386447</latitude>
+				<altitude>7.290734676937483</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999383151196</gx:fovy>
+				<range>50.96248248107258</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.9452927303358,-6.21252527591853,7.575923097426962</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="07D30F3EF0426E3D7560">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Lebak Bulus</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0B63EFF3BB421806E300">
+			<name>Lebak Bulus arah selatan jalan</name>
+			<LookAt>
+				<longitude>106.7797774614064</longitude>
+				<latitude>-6.28705310928853</latitude>
+				<altitude>36.12216335771927</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>184.9624578508156</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7793678545141,-6.287175536740716,0 106.7794629522706,-6.28710378853367,0 106.7795397177221,-6.287193758623967,0 106.7797254611092,-6.287036637392715,0 106.7797803204629,-6.28695932939688,0 106.7798900622653,-6.286861645969723,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0BA81EDE0442180698B8">
+			<name>Lebak Bulus arah selatan</name>
+			<LookAt>
+				<longitude>106.7797774614064</longitude>
+				<latitude>-6.28705310928853</latitude>
+				<altitude>36.12216335771927</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>184.9624578508156</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7793621257347,-6.287182369989591,35.32628085455789</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="08E0978335421806898C">
+			<name>Lebak Bulus arah utara jalan</name>
+			<LookAt>
+				<longitude>106.7797774614064</longitude>
+				<latitude>-6.28705310928853</latitude>
+				<altitude>36.12216335771927</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>184.9624578508156</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7798256762125,-6.287217181415601,0 106.779694602707,-6.287067309333189,0 106.7797414573567,-6.287016185648583,0 106.7797780331624,-6.286962743575568,0 106.7798912011443,-6.286862789332885,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="023F80BA6C42180631A4">
+			<name>Lebak Bulus arah utara</name>
+			<LookAt>
+				<longitude>106.7797902661157</longitude>
+				<latitude>-6.287162534900814</latitude>
+				<altitude>36.70662187481003</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>264.0272522652231</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7798154685348,-6.287240919738176,37.12022311369613</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0ED7778EBE426E8FB4EF">
+			<name>Lebak Bulus Platform</name>
+			<LookAt>
+				<longitude>106.7800513546546</longitude>
+				<latitude>-6.286861583541562</latitude>
+				<altitude>36.86290711591388</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.2306592713467</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.779890671502,-6.286866281072068,35.760257079105</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0709CB2171426E43CDF3">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Tarakan</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0B332F6623421800259F">
+			<name>Halte Tarakan jalan</name>
+			<LookAt>
+				<longitude>106.8102369662858</longitude>
+				<latitude>-6.171121066353132</latitude>
+				<altitude>1.457861770563342</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>106.0738479579414</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8103871304437,-6.17110826970827,0 106.8101749146495,-6.171142061023795,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0C1E372EC042180007E8">
+			<name>Halte Tarakan</name>
+			<LookAt>
+				<longitude>106.8102369662858</longitude>
+				<latitude>-6.171121066353132</latitude>
+				<altitude>1.457861770563342</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>106.0738479579414</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8103897842196,-6.171110237442508,0.4847238853240365</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="003242CC3E426E8FF974">
+			<name>Tarakan Platform</name>
+			<LookAt>
+				<longitude>106.810190266953</longitude>
+				<latitude>-6.171153961310967</latitude>
+				<altitude>1.884886567077284</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>49.1374435410853</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8101754515348,-6.171144708119624,2.13967425855847</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="03E3536F0F426E4DCCF7">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Tanjung Duren</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0CF0ABE2CA4217FC3683">
+			<name>Tanjung Duren Arah Timur arah barat jalan</name>
+			<LookAt>
+				<longitude>106.7928036337627</longitude>
+				<latitude>-6.175785327760111</latitude>
+				<altitude>3.542597633734483</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.2427107981493</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7925161631997,-6.176037882116997,0 106.7923944771971,-6.175916650949954,0 106.7927593323186,-6.175521699379548,0 106.7931114976981,-6.175847540568915,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0FBADF92094217FBD148">
+			<name>Tanjung Duren Arah Timur arah barat</name>
+			<LookAt>
+				<longitude>106.7928408810396</longitude>
+				<latitude>-6.175855559123725</latitude>
+				<altitude>3.594887440926029</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.1904221339937</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7925148429607,-6.176042885864899,3.222252072756573</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="02C79679774217FBA34B">
+			<name>Tanjung Duren Arah Timur arah timur jalan 2</name>
+			<LookAt>
+				<longitude>106.7927855895795</longitude>
+				<latitude>-6.17561522258915</latitude>
+				<altitude>3.593422025040531</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.1918823227534</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7926377892495,-6.175257089423301,0 106.7928438161254,-6.175430106213917,0 106.7927605506928,-6.17552139278166,0 106.7931126994438,-6.175844523597341,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0853F47EA74217FACB20">
+			<name>Tanjung Duren Arah Timur arah timur 2</name>
+			<LookAt>
+				<longitude>106.7927855896008</longitude>
+				<latitude>-6.175615222599717</latitude>
+				<altitude>3.593422025040531</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.1918823227534</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7926377521673,-6.17526208981077,4.22222347989509</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="08E919990F4217FB2759">
+			<name>Tanjung Duren Arah Timur arah timur jalan 1</name>
+			<LookAt>
+				<longitude>106.7927855896008</longitude>
+				<latitude>-6.175615222599717</latitude>
+				<altitude>3.593422025040531</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.1918823227534</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7930666952688,-6.175653705490899,0 106.7929615342034,-6.175538811924634,0 106.7928438161254,-6.17543010623505,0 106.7927605507141,-6.175521392792226,0 106.7931124268466,-6.175846445536277,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0479D5BB884217C1F94F">
+			<name>Tanjung Duren Arah Barat arah timur jalan 2</name>
+			<LookAt>
+				<longitude>106.79270503889</longitude>
+				<latitude>-6.175440135863599</latitude>
+				<altitude>3.315702322820135</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>151.4730402366877</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7926274944764,-6.175255940110111,0 106.7927398932817,-6.175341723774683,0 106.7928447254714,-6.175427678514955,0 106.792526054172,-6.175778837321744,0 106.7921912519689,-6.175497364503742,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0F28A7381E4217C19319">
+			<name>Tanjung Duren Arah Barat arah timur 2</name>
+			<LookAt>
+				<longitude>106.7927050389007</longitude>
+				<latitude>-6.175440135884733</latitude>
+				<altitude>3.315702322820135</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>151.4730402366877</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.792626566834,-6.175256872371828,4.173640557951542</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0F11BCF30C4217FA6018">
+			<name>Tanjung Duren Arah Timur arah timur 1</name>
+			<LookAt>
+				<longitude>106.7927855896008</longitude>
+				<latitude>-6.175615222599717</latitude>
+				<altitude>3.593422025040531</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>208.1918823227534</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.793068030101,-6.17566128657092,5.938271795986749</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BF53A003F4217BFABA9">
+			<name>Tanjung Duren Arah Barat arah timur jalan 1</name>
+			<LookAt>
+				<longitude>106.7927744229707</longitude>
+				<latitude>-6.175661946131447</latitude>
+				<altitude>3.50722278310148</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>155.2477440684197</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7930709507945,-6.175659536852079,0 106.7929625936163,-6.175540509048393,0 106.7928473493975,-6.175430385308057,0 106.7925245731068,-6.175777802452285,0 106.7921923098912,-6.175499743979223,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="03C5D524134217BF569C">
+			<name>Tanjung Duren Arah Barat arah timur 1</name>
+			<LookAt>
+				<longitude>106.7926523561119</longitude>
+				<latitude>-6.17565707181648</latitude>
+				<altitude>3.371619909535886</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>224.53320239616</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.793074694765,-6.175663196423923,5.90471206656728</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="030B5F129F4217BC999C">
+			<name>Tanjung Duren Arah Barat arah barat jalan</name>
+			<LookAt>
+				<longitude>106.7926523411244</longitude>
+				<latitude>-6.175657058674831</latitude>
+				<altitude>3.371525587853921</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>224.5332951065575</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7925172874631,-6.176043442616024,0 106.7923949675976,-6.175917122686267,0 106.7925269874431,-6.175778961325912,0 106.792189930472,-6.175497401189651,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="024833386B4217BACB24">
+			<name>Tanjung Duren Arah Barat arah barat</name>
+			<LookAt>
+				<longitude>106.7924747180835</longitude>
+				<latitude>-6.175827198778816</latitude>
+				<altitude>3.107300684954706</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>161.1212374661773</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7925248613657,-6.176038947458066,3.212690809405838</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="05282932F6426EFC76E1">
+			<name>Tanjung Duren Platform Timur</name>
+			<LookAt>
+				<longitude>106.7931003840181</longitude>
+				<latitude>-6.17576688106274</latitude>
+				<altitude>6.474856229006962</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>159.9441514938917</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.793112672494,-6.175851423858601,7.00150213033901</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="05EA6C5983426EFE0971">
+			<name>Tanjung Duren Platform Barat</name>
+			<LookAt>
+				<longitude>106.7922645131771</longitude>
+				<latitude>-6.175513855373889</latitude>
+				<altitude>3.027531553308935</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>48.06976452937761</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7921905334012,-6.175498612535156,2.820973188160167</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0D6923E1B1426E5174B0">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Sunter Kelapa Gading</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="06AAD482AD421735AE48">
+			<name>Sunter Kelapa Gading arah utara jalan</name>
+			<LookAt>
+				<longitude>106.8909020992327</longitude>
+				<latitude>-6.142632298095727</latitude>
+				<altitude>1.33875605978619</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>200.505170560682</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8905007752635,-6.14257418056506,0 106.8904809865745,-6.142692910604779,0 106.8907052966134,-6.142736828434835,0 106.8907111731178,-6.142719438478824,0 106.8908452348506,-6.142751898002175,0 106.8908488497022,-6.142734299825158,0 106.8906684069101,-6.142694571656926,0 106.8906546101639,-6.14274323038806,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0D1130E1A14217350B00">
+			<name>Sunter Kelapa Gading arah utara</name>
+			<LookAt>
+				<longitude>106.8906998755141</longitude>
+				<latitude>-6.14270075697558</latitude>
+				<altitude>1.265756866686618</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>135.3409211751023</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8905107114189,-6.14257412602485,1.167309231105433</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="064ECDC750421734551E">
+			<name>Sunter Kelapa Gading arah selatan jalan</name>
+			<LookAt>
+				<longitude>106.8909673239091</longitude>
+				<latitude>-6.142802660178088</latitude>
+				<altitude>1.673465499426314</altitude>
+				<heading>38.99118099397013</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>190.8313852614993</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8910592689912,-6.143055103146239,0 106.8910725082835,-6.14299178392733,0 106.8910543718652,-6.142910923362081,0 106.8911309462345,-6.142660108953692,0 106.8911060375506,-6.14265425506105,0 106.8910617928785,-6.142814903786006,0 106.8907059258957,-6.142737580977204,0 106.8907115015429,-6.142719636566358,0 106.8908450142941,-6.142751534801243,0 106.8908487643951,-6.142734296908879,0 106.8906681849206,-6.142694633527035,0 106.8906545774194,-6.142743230514858,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0A552B7F064217326A87">
+			<name>Sunter Kelapa Gading arah selatan</name>
+			<LookAt>
+				<longitude>106.8910639815809</longitude>
+				<latitude>-6.14280483141235</latitude>
+				<altitude>2.001940471817363</altitude>
+				<heading>39.54118037898162</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>102.9702631044711</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.89105522574,-6.143073748575867,2.374519514346187</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="04A7A8131A426EF9C90F">
+			<name>Sunter Kelapa Gading Platform</name>
+			<LookAt>
+				<longitude>106.8907540511662</longitude>
+				<latitude>-6.142769735479358</latitude>
+				<altitude>1.407003594624243</altitude>
+				<heading>359.9793699853235</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99998743249319</gx:fovy>
+				<range>98.68741358437546</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.890656986196,-6.142752539294352,1.401830794119865</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="004E2F95F4426E52CF00">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Simpang Ragunan Ar-Raudhah</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0C3A252A0B42172B8C86">
+			<name>Simpang Ragunan Ar-Raudhah jalan</name>
+			<LookAt>
+				<longitude>106.8222138274833</longitude>
+				<latitude>-6.29443994397456</latitude>
+				<altitude>39.37222721003553</altitude>
+				<heading>359.9795277431779</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>112.8050979528052</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8222252933338,-6.294351630073146,0 106.8221485610357,-6.29456671242716,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0AC5480ECD42172B500C">
+			<name>Simpang Ragunan Ar-Raudhah</name>
+			<LookAt>
+				<longitude>106.8222138274833</longitude>
+				<latitude>-6.29443994397456</latitude>
+				<altitude>39.37222721003553</altitude>
+				<heading>359.9795277431779</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>112.8050979528052</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8222245966554,-6.294353018739706,39.20793987870368</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0DD8A180F3426E9D9D0F">
+			<name>Simpang Ragunan Ar-Raudhah Platform</name>
+			<LookAt>
+				<longitude>106.8221756664195</longitude>
+				<latitude>-6.294489888797324</latitude>
+				<altitude>39.67959909845462</altitude>
+				<heading>359.9794764383651</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.0445895036865</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8221478272162,-6.294569150840289,40.13649393984991</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0C8CAF2D02426E53AB58">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Senayan Bank DKI</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0E97CE9BD04217236ABB">
+			<name>Senayan Bank DKI arah barat jalan</name>
+			<LookAt>
+				<longitude>106.8061529899085</longitude>
+				<latitude>-6.224211555767844</latitude>
+				<altitude>12.00593282191444</altitude>
+				<heading>41.05152348793845</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>163.254990440837</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8059763033125,-6.224456607377369,0 106.8057348691356,-6.224622816326194,0 106.8057216627818,-6.224599859831978,0 106.8060710552738,-6.224353050718062,0 106.8059139147549,-6.224101836205122,0 106.8061148564596,-6.223969978551178,0 106.8061314404018,-6.223993520646052,0 106.8057546541747,-6.224255898935679,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="062C4BA498421722BFE8">
+			<name>Senayan Bank DKI arah barat</name>
+			<LookAt>
+				<longitude>106.805997622239</longitude>
+				<latitude>-6.224433483214538</latitude>
+				<altitude>12.16016980067547</altitude>
+				<heading>41.05154155422256</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00009947403399</gx:fovy>
+				<range>124.085380607612</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8059415164276,-6.224437872183443,12.16127989507879</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0B068693CB4216AB62F3">
+			<name>Senayan Bank DKI arah timur jalan</name>
+			<LookAt>
+				<longitude>106.8058965277894</longitude>
+				<latitude>-6.224128950074413</latitude>
+				<altitude>12.22560727934954</altitude>
+				<heading>30.63266792382935</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.0000129787942</gx:fovy>
+				<range>218.1864803634744</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8057491700451,-6.223910403061044,0 106.8056008352259,-6.224013094114961,0 106.8055835670143,-6.22399277753588,0 106.8057494223673,-6.223872204769284,0 106.8059134062868,-6.224103472295706,0 106.8061148564383,-6.223970285192688,0 106.8061307257827,-6.223992274775461,0 106.8057556865839,-6.224253839871023,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0BCF07B9134216AAD2A4">
+			<name>Senayan Bank DKI arah timur</name>
+			<LookAt>
+				<longitude>106.8056989228907</longitude>
+				<latitude>-6.224080212223956</latitude>
+				<altitude>12.30035029538336</altitude>
+				<heading>30.63268344786279</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.0000129787942</gx:fovy>
+				<range>141.0255171380777</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8057064173569,-6.223953570203748,12.30032630860512</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BCC900AA7426EA4BEA8">
+			<name>Senayan Bank DKI Platform</name>
+			<LookAt>
+				<longitude>106.8058180043808</longitude>
+				<latitude>-6.224294124445089</latitude>
+				<altitude>11.92365671828011</altitude>
+				<heading>41.05153282769865</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>65.87138055884679</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8057544662296,-6.224256603760187,12.15057021308497</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="04B66C2CD3426E54D8B4">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Salemba</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0294838DB54216A5B5C1">
+			<name>Salemba arah utara jalan</name>
+			<LookAt>
+				<longitude>106.8489502909727</longitude>
+				<latitude>-6.193652610992407</latitude>
+				<altitude>6.853096387447575</altitude>
+				<heading>9.129910511363162</heading>
+				<tilt>9.29372325000873</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>98.87705270233712</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8487917976426,-6.193643224549408,0 106.8489020150636,-6.193866492444812,0 106.8489171081943,-6.19385766320106,0 106.8488448300626,-6.193707255427037,0 106.8490153572362,-6.193617793033884,0 106.8491412214388,-6.193856971475606,0 106.8491587581016,-6.193847637876588,0 106.8489795659447,-6.193516587454065,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="007EF2DAC14216A5063E">
+			<name>Salemba arah utara</name>
+			<LookAt>
+				<longitude>106.8490289708863</longitude>
+				<latitude>-6.193668332496129</latitude>
+				<altitude>6.973247090508751</altitude>
+				<heading>26.280723234836</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>145.0643876585127</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8488054200231,-6.193621432511353,6.615607538587569</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="050C0610944216A3A809">
+			<name>Salemba arah selatan jalan</name>
+			<LookAt>
+				<longitude>106.8489424827701</longitude>
+				<latitude>-6.19352637777617</latitude>
+				<altitude>7.177114436497673</altitude>
+				<heading>203.3661691228743</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>139.975977495069</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8491687349201,-6.193456693101705,0 106.8492385264698,-6.19358310673875,0 106.8492525903155,-6.19357571973678,0 106.8492120412229,-6.193513358008909,0 106.8490172914399,-6.19361479512438,0 106.8491410122744,-6.193855166506519,0 106.8491573866039,-6.193846385387303,0 106.8490658915765,-6.193673435901407,0 106.8489792917662,-6.193515122695964,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0C5204F8BD4216A3176E">
+			<name>Salemba arah selatan</name>
+			<LookAt>
+				<longitude>106.8491156543854</longitude>
+				<latitude>-6.193501450888794</latitude>
+				<altitude>8.142440969967204</altitude>
+				<heading>203.3661527992272</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>51.5923163604748</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.849164217525,-6.193457512348084,8.29480003976018</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0D91C01D66426EA54334">
+			<name>Salemba Platform</name>
+			<LookAt>
+				<longitude>106.8490585191411</longitude>
+				<latitude>-6.193473838804747</latitude>
+				<altitude>8.329096433186645</altitude>
+				<heading>9.129893491733815</heading>
+				<tilt>9.276545045445078</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>54.48775478289464</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8489784371812,-6.193517021284253,7.825329600792143</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="017F1F589A426E56015B">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Rawamangun</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0EA964C902421680BFA6">
+			<name>Rawamangun arah timur jalan</name>
+			<LookAt>
+				<longitude>106.8800723929613</longitude>
+				<latitude>-6.19283274859032</latitude>
+				<altitude>6.569784304251773</altitude>
+				<heading>1.166417862644126e-11</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>185.8451071896343</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8800751273917,-6.192721582639248,0 106.8800423944378,-6.192716178611384,0 106.8800443980261,-6.192698125764146,0 106.8800950667508,-6.192698704104144,0 106.8800815819282,-6.192863861166401,0 106.8797922482844,-6.192830362853638,0 106.8797885814742,-6.19286129848699,0 106.8802514428468,-6.192906129523698,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="01CAEAD4E742168002A0">
+			<name>Rawamangun arah timur</name>
+			<LookAt>
+				<longitude>106.8800551224912</longitude>
+				<latitude>-6.192824639519181</latitude>
+				<altitude>6.580739375400726</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>147.0410196871126</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8800742183653,-6.192723389217412,6.646901032395029</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0FC0D5F3C342167EEDDE">
+			<name>Rawamangun arah barat jalan</name>
+			<LookAt>
+				<longitude>106.8800927874021</longitude>
+				<latitude>-6.192896212052325</latitude>
+				<altitude>6.582883202901469</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>150.6712227756362</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8800772371995,-6.193065763643199,0 106.8797593435938,-6.193039211078489,0 106.8797574755431,-6.193054996696373,0 106.8800597649016,-6.193078446589031,0 106.8800788055776,-6.192892505304518,0 106.8798288870722,-6.192864691674064,0 106.8798326337627,-6.192846153507182,0 106.8801972514108,-6.192880448441129,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="03AD864C8842167C94DC">
+			<name>Rawamangun arah barat</name>
+			<LookAt>
+				<longitude>106.8800099398318</longitude>
+				<latitude>-6.19282875040773</latitude>
+				<altitude>6.500062418608938</altitude>
+				<heading>276.8195495746825</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>114.5389562169112</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.880090048899,-6.193075785806709,6.587867238382154</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0B538FE157426EA5BFE3">
+			<name>Rawamangun Platform</name>
+			<LookAt>
+				<longitude>106.8802619000528</longitude>
+				<latitude>-6.192883091191029</latitude>
+				<altitude>6.431915260147996</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>80.11543499338588</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8802255023747,-6.192894225133466,6.489104951045599</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0C15EAB967426E572970">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Rasuna Said</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0F95AA006B4216566268">
+			<name>Rasuna Said arah utara jalan</name>
+			<LookAt>
+				<longitude>106.832107891729</longitude>
+				<latitude>-6.221068173854392</latitude>
+				<altitude>15.92606380906629</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>225.084597484929</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8318231481261,-6.220914132546661,0 106.8318095424492,-6.220849802257547,0 106.8320204207642,-6.220776958505314,0 106.832128972463,-6.221116823459439,0 106.8322279148311,-6.221525166034791,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0ED72AAFBF421655BD94">
+			<name>Rasuna Said arah utara</name>
+			<LookAt>
+				<longitude>106.8318881663711</longitude>
+				<latitude>-6.220875745044445</latitude>
+				<altitude>16.12243419616015</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>53.23087992481305</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8318258186608,-6.220916081606852,16.03713145793598</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0ECC926BA64216541027">
+			<name>Rasuna Said arah selatan jalan</name>
+			<LookAt>
+				<longitude>106.8322295916128</longitude>
+				<latitude>-6.221105266386743</latitude>
+				<altitude>15.57329241028759</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>372.7287098961825</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.832234268964,-6.220701748120474,0 106.8322709176138,-6.220815610650786,0 106.8322569730718,-6.220819662911261,0 106.8322142277128,-6.220753695145373,0 106.8321975946642,-6.220712176628734,0 106.8320139091442,-6.220774315205107,0 106.8321250631935,-6.221161070235999,0 106.8321966703544,-6.221527205285225,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="02868AC33442165337A4">
+			<name>Rasuna Said arah selatan</name>
+			<LookAt>
+				<longitude>106.8321478597419</longitude>
+				<latitude>-6.221000630766897</latitude>
+				<altitude>15.8410653815177</altitude>
+				<heading>100.3431911243305</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>165.9468020640816</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8322301403305,-6.220701274184239,14.63709412676267</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="05AF923506426EA6498F">
+			<name>Rasuna Said Platform</name>
+			<LookAt>
+				<longitude>106.8323308603863</longitude>
+				<latitude>-6.221427264915999</latitude>
+				<altitude>15.00104099042291</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>131.1480355069216</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.8322171317009,-6.221532786484985,16.07749390189039</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0800242DE8426E58E39F">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Pulo Nangka</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="0C5AC9F6E942160CF80C">
+			<name>Pulo Nangka arah barat jalan</name>
+			<LookAt>
+				<longitude>106.7382272728236</longitude>
+				<latitude>-6.154550929247082</latitude>
+				<altitude>3.955572194697274</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>43.97207273569889</gx:fovy>
+				<range>86.42824240380834</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7384049942798,-6.154754756953576,0 106.738064165926,-6.15475726053538,0 106.7380633187069,-6.154777484226953,0 106.7382802704749,-6.154779030982731,0 106.7382769644645,-6.154598962145497,0 106.7385315906803,-6.15459950591104,0 106.738531590723,-6.154620324491361,0 106.7381695804465,-6.154623135186072,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0E125128FB42160B88A0">
+			<name>Pulo Nangka arah barat</name>
+			<LookAt>
+				<longitude>106.7382272728449</longitude>
+				<latitude>-6.154550929247082</latitude>
+				<altitude>3.955572194697274</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>43.97207273569889</gx:fovy>
+				<range>86.42824240380833</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7384085065145,-6.154756163837091,2.001789387368411</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="062ECEFAE14216030696">
+			<name>Pulo Nangka arah timur jalan</name>
+			<LookAt>
+				<longitude>106.7383982433033</longitude>
+				<latitude>-6.154553675305336</latitude>
+				<altitude>2.551816474355191</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>211.175627398734</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7381699397875,-6.154441719520884,0 106.737957541139,-6.154448861084108,0 106.7379587324482,-6.154472011851564,0 106.7382727264591,-6.154469284451042,0 106.7382742712349,-6.154598852310744,0 106.7385337446591,-6.15459973267115,0 106.7385337409097,-6.154619523629973,0 106.7381776277291,-6.154623366870569,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="071065310A421601AC20">
+			<name>Pulo Nangka arah timur</name>
+			<LookAt>
+				<longitude>106.7381664139993</longitude>
+				<latitude>-6.154620500813173</latitude>
+				<altitude>4.728048301754814</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>162.7938952791738</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7381719533597,-6.154450772596277,4.194313549200221</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="094E89B376426EA6C9E8">
+			<name>Pulo Nangka Platform</name>
+			<LookAt>
+				<longitude>106.7382375871527</longitude>
+				<latitude>-6.154617157931427</latitude>
+				<altitude>3.824674519510498</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>43.9720632897406</gx:fovy>
+				<range>58.60178446365354</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7381706632727,-6.154626296217774,4.697710117181513</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="05D4A3B6D8426E5C48BF">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Petukangan D&apos;Masiv</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_17513B609E42CC473E07</styleUrl>
+		<Placemark id="049B5711554215FDF0A8">
+			<name>Petukangan D&apos;Masiv timur</name>
+			<LookAt>
+				<longitude>106.7476453075702</longitude>
+				<latitude>-6.236403756723931</latitude>
+				<altitude>15.41464511943569</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.2040043504494</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0F082A5EC042CC473E07</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7476995550662,-6.236434938698042,0 106.7480143004013,-6.236491335245082,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0DF33F56524215FD8264">
+			<name>Petukangan D&apos;Masiv barat</name>
+			<LookAt>
+				<longitude>106.7476453075702</longitude>
+				<latitude>-6.236403756723931</latitude>
+				<altitude>15.41464511943569</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.2040043504494</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7476988158089,-6.23643493799783,0 106.7474657276675,-6.236414675935346,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0B63C596E44215FC5F51">
+			<name>Petukangan D&apos;Masiv Gate</name>
+			<LookAt>
+				<longitude>106.747696753729</longitude>
+				<latitude>-6.236432316390428</latitude>
+				<altitude>14.98151446135858</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>64.0817511962814</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7476993245378,-6.236436444676135,14.9339911506756</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="05C7C722F0426EFA6678">
+			<name>Petukangan D&apos;Masiv Platform Barat</name>
+			<LookAt>
+				<longitude>106.747540716664</longitude>
+				<latitude>-6.236399861105639</latitude>
+				<altitude>16.11791910247706</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999999998298</gx:fovy>
+				<range>91.96302995332189</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7474663275099,-6.236415887121821,15.86889553311614</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="06C3316ABC426EFADE49">
+			<name>Petukangan D&apos;Masiv Platform Timur</name>
+			<LookAt>
+				<longitude>106.7476488324097</longitude>
+				<latitude>-6.236390193958166</latitude>
+				<altitude>15.53146806301965</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>34.99999999998298</gx:fovy>
+				<range>92.54948116112247</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0E9F4112FC42CC473E04</styleUrl>
+			<Point>
+				<coordinates>106.7480149319432,-6.236493730853038,16.54584794561114</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+</Document>
+</kml>

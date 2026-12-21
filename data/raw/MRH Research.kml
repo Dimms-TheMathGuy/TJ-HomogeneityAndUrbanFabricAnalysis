@@ -1,0 +1,2531 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:ex="http://earth.google.com/kml/ext">
+<Document id="1NhJaO9uygmH1-o5sc8u4-nSnpwmOujXF">
+	<ex:extension>base64;Co4BCoEBCn8KAggBEnkKdwokCiAKAwjQDxoHCNLtZRD_ASEAAAAAAADwPykAAAAAAAAAABgAEg8KCAitgO8HEP8BEKAfGAAaGgoHCP___wcQQBIICK2A7wcQ_wEYoB8gACgAIgkIARIFCP___wcqFwgBEggI____BxD_ARkAAAAAAADwPyAAEgQIARAAGgIIAA</ex:extension>
+	<name>MRH Research</name>
+	<gx:CascadingStyle kml:id="__managed_style_2DD273F69D42B2F46E29_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff3c8e38</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_0B0C28168C42B2F46E2E">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0B0C28168C42B2F46E2E_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0B0C28168C42B2F46E2E_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_2DD273F69D42B2F46E29_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff3c8e38</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1C3C8CBDD342B2F46E2C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_1C3C8CBDD342B2F46E2C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_1C3C8CBDD342B2F46E2C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_162BADC44F42B2F46E29_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd27619</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_01EDD385CD42B2F46E29_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_162BADC44F42B2F46E29">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_162BADC44F42B2F46E29_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_162BADC44F42B2F46E29_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_01EDD385CD42B2F46E29_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2f2fd3</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0B0C28168C42B2F46E2E_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffa21f7b</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_162BADC44F42B2F46E29_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffd27619</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_11835137B042B2F46E28">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_11835137B042B2F46E28_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_11835137B042B2F46E28_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_03185C861042B2F46E2B_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_21B79A05D642B2F46E2C_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_11835137B042B2F46E28_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00F81146A442B2F46E28_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_21B79A05D642B2F46E2C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_21B79A05D642B2F46E2C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_21B79A05D642B2F46E2C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_00F81146A442B2F46E28">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<StyleMap id="__managed_style_0D6719C46542B2F46E2C">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_0D6719C46542B2F46E2C_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_0D6719C46542B2F46E2C_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_03185C861042B2F46E2B_highlight">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0D6719C46542B2F46E2C_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff6b7900</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_0B0C28168C42B2F46E2E_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ffa21f7b</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_01EDD385CD42B2F46E29">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_01EDD385CD42B2F46E29_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_01EDD385CD42B2F46E29_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_0D6719C46542B2F46E2C_normal">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff6b7900</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_03185C861042B2F46E2B">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_03185C861042B2F46E2B_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_03185C861042B2F46E2B_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_21B79A05D642B2F46E2C_normal">
+		<ex:extension>base64;Eq4BGAEiqQEKpgEKT2h0dHBzOi8vZWFydGguZ29vZ2xlLmNvbS9iYWxsb29uX2NvbXBvbmVudHMvYmFzZS8xLjEuMC4wL2NhcmRfdGVtcGxhdGUua21sI21haW4SUwpPaHR0cHM6Ly9lYXJ0aC5nb29nbGUuY29tL2JhbGxvb25fY29tcG9uZW50cy9iYXNlL2N1cnJlbnQvY2FyZF90ZW1wbGF0ZS5rbWwjbWFpbhgA</ex:extension>
+		<styleUrl>https://earth.google.com/balloon_components/base/1.1.0.0/card_template.kml#main</styleUrl>
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff007cf5</color>
+				<width>2.66667</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_2DD273F69D42B2F46E29">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_2DD273F69D42B2F46E29_normal</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_2DD273F69D42B2F46E29_highlight</styleUrl>
+		</Pair>
+	</StyleMap>
+	<gx:CascadingStyle kml:id="__managed_style_11835137B042B2F46E28_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_00F81146A442B2F46E28_highlight">
+		<ex:extension>base64;EgIYAQ</ex:extension>
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/document/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<Folder id="08742B247C422117653B">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Cililitan</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="08F058FEE04221175089">
+			<name>Cililitan Arah barat</name>
+			<LookAt>
+				<longitude>106.8662585871956</longitude>
+				<latitude>-6.2624975047152</latitude>
+				<altitude>26.36316771099921</altitude>
+				<heading>56.34203440341445</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.4894017201659</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.866148183205,-6.262470750803236,0 106.866319594262,-6.262253334537232,0 106.8663372531253,-6.262268855521198,0 106.8661448214696,-6.262503695391826,0 106.8662813183822,-6.262600544849174,0 106.8661268176299,-6.262809719986732,0 106.8661129459329,-6.26279793031487,0 106.8663917001185,-6.262401071845582,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="03A7103ABF42211C6751">
+			<name>Cililitan Arah Timur</name>
+			<LookAt>
+				<longitude>106.8665845589979</longitude>
+				<latitude>-6.263154621708282</latitude>
+				<altitude>26.07104082207054</altitude>
+				<heading>224.0810292896014</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>307.5590948963509</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0D6719C46542B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8663236856656,-6.262898894625268,0 106.8664281864277,-6.262737942343906,0 106.8664170626089,-6.262730235290118,0 106.8663091377874,-6.262890681402534,0 106.8662960715494,-6.26288046348077,0 106.8664252961352,-6.262693636948237,0 106.8662836447149,-6.262589257600459,0 106.8661268808378,-6.262814887889903,0 106.8661121324201,-6.262802139612278,0 106.8663929387945,-6.262426536110624,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0211C3B8FF4221424798">
+			<name>Cililitan Arah Timur</name>
+			<LookAt>
+				<longitude>106.8663221019606</longitude>
+				<latitude>-6.262937081612772</latitude>
+				<altitude>25.76726013036807</altitude>
+				<heading>37.06173315977532</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>42.64734487876012</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8663175505676,-6.26290379479406,25.8623404231952</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0967451EEC4222EBBF41">
+			<name>Cililitan Arah Barat</name>
+			<LookAt>
+				<longitude>106.8662022238192</longitude>
+				<latitude>-6.262492859293277</latitude>
+				<altitude>26.55376881957939</altitude>
+				<heading>56.32352322700812</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>50.5431475590558</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.866146668923,-6.26247211532867,26.70986042078118</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0CDD30F88B4266F3EBA3">
+			<name>Cililitan Platform</name>
+			<LookAt>
+				<longitude>106.8663999944468</longitude>
+				<latitude>-6.262413617544132</latitude>
+				<altitude>26.22609094638957</altitude>
+				<heading>56.3410902639416</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>70.15803120523744</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8663937927073,-6.262416094573351,26.2324465938351</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="041867B32E422319A738">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Denpasar</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0D43C8AACB422318DE88">
+			<name>Denpasar Timur - Selatan</name>
+			<LookAt>
+				<longitude>106.82210759263</longitude>
+				<latitude>-6.23294787047318</latitude>
+				<altitude>13.96804603107159</altitude>
+				<heading>323.3122856736625</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>70.91697010747339</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8221081561333,-6.232961476664573,13.88537147756936</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="067D85978A4223192C09">
+			<name>Denpasar Timur - Utara</name>
+			<LookAt>
+				<longitude>106.8218129290362</longitude>
+				<latitude>-6.232605411166833</latitude>
+				<altitude>14.76726512536015</altitude>
+				<heading>323.3123150358687</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>58.49727666814034</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.821780567405,-6.232616626437162,14.43675162057795</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="04D63560F5422316BF68">
+			<name>Denpasar Barat - Selatan</name>
+			<LookAt>
+				<longitude>106.8218174751353</longitude>
+				<latitude>-6.233390026431246</latitude>
+				<altitude>15.88252749108744</altitude>
+				<heading>315.8353959472446</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>60.71196581976437</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8218266692568,-6.233509131839527,15.34466768321828</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="07AC3286AE4223178B79">
+			<name>Denpasar Barat - Utara</name>
+			<LookAt>
+				<longitude>106.8215496588076</longitude>
+				<latitude>-6.23312268922714</latitude>
+				<altitude>14.22677724311162</altitude>
+				<heading>315.2369899868945</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>80.9349195795494</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8214623103592,-6.233126716597463,14.22165450984336</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="077E6BB78242230F7B54">
+			<name>Denpasar Arah Timur - Utara ke halte barat (Skenario 2)</name>
+			<LookAt>
+				<longitude>106.8218184204279</longitude>
+				<latitude>-6.233019746773368</latitude>
+				<altitude>14.01799479179988</altitude>
+				<heading>323.1572946007639</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>150.6766463338863</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_0B0C28168C42B2F46E2E</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8217812656505,-6.232613830353231,0 106.8220051242653,-6.232823543927695,0 106.8216804198802,-6.233139676047788,0 106.8216210421213,-6.233078023322119,0 106.8217397025954,-6.233201587173558,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="04AAD844DA42230A3629">
+			<name>Denpasar Arah Timur - Utara ke halte barat (skenario 1)</name>
+			<LookAt>
+				<longitude>106.8218584713927</longitude>
+				<latitude>-6.232735311644003</latitude>
+				<altitude>14.38405345532112</altitude>
+				<heading>323.1573552203226</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>121.9438283707678</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_01EDD385CD42B2F46E29</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8217779899754,-6.232618129367983,0 106.822000175823,-6.232828990186324,0 106.8216703570556,-6.233142271697289,0 106.8219356965798,-6.233411280698443,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="018648A6E842213A70FE">
+			<name>Denpasar Arah Barat - Utara (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8215411708931</longitude>
+				<latitude>-6.233291852197651</latitude>
+				<altitude>14.82012225182821</altitude>
+				<heading>301.1232486023114</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>108.3839592861295</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_162BADC44F42B2F46E29</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8214594823911,-6.233128231830679,0 106.8215741643356,-6.233241589059848,0 106.8216831876204,-6.233134608248699,0 106.8216273483894,-6.23307502463704,0 106.8216122351188,-6.233088461639966,0 106.8217300511121,-6.233212968209842,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0AD3A4A47A422139674C">
+			<name>Denpasar Arah Barat - Selatan (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8216703386576</longitude>
+				<latitude>-6.233258064527435</latitude>
+				<altitude>14.63530110660107</altitude>
+				<heading>301.1232468107908</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>141.0984338656635</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.821821276073,-6.233508915189171,0 106.8215689130415,-6.233240488347742,0 106.8216729516345,-6.233133197896134,0 106.8216200062239,-6.233076486385015,0 106.8217359152124,-6.233212496280223,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="07AD70DD48422133F0A0">
+			<name>Denpasar Arah Barat - Utara</name>
+			<LookAt>
+				<longitude>106.821764046806</longitude>
+				<latitude>-6.233551018931939</latitude>
+				<altitude>15.58372140764873</altitude>
+				<heading>311.8279732812178</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>196.5773555075793</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_2DD273F69D42B2F46E29</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8214647095371,-6.233124356639395,0 106.8215785119251,-6.233239727382043,0 106.8216799770721,-6.23314465646413,0 106.8219343458059,-6.233413257082994,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="087539B6AC422131F926">
+			<name>Denpasar Arah Barat - Selatan</name>
+			<LookAt>
+				<longitude>106.8216468460739</longitude>
+				<latitude>-6.233488411624725</latitude>
+				<altitude>15.72888314107743</altitude>
+				<heading>315.8351125725191</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>129.4251286585131</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8218305882194,-6.233508932139411,0 106.8215736958876,-6.233235104050245,0 106.8216730151857,-6.233139590399259,0 106.8219389854533,-6.233412320263001,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0B21E5AB3E42234F5A80">
+			<name>Denpasar Arah Timur - Selatan ke halte barat (skenario 1)</name>
+			<LookAt>
+				<longitude>106.8220235161744</longitude>
+				<latitude>-6.232817921339275</latitude>
+				<altitude>14.45059909174485</altitude>
+				<heading>307.4881027957619</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>116.5274667651829</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.822105166443,-6.232958842328872,0 106.8219975101725,-6.232831622013233,0 106.8216725405276,-6.233143131108703,0 106.8219365392372,-6.233405537763101,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="07D4EC5DBB422350B38C">
+			<name>Denpasar Arah Timur - Selatan ke halte barat (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8217294855221</longitude>
+				<latitude>-6.233083806226447</latitude>
+				<altitude>14.12269025174032</altitude>
+				<heading>307.4881398950532</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>152.5335544729933</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8221057222486,-6.232956650593955,0 106.8219970941006,-6.232831845150073,0 106.8216808316267,-6.233134286128156,0 106.8216250529854,-6.233076914315825,0 106.8217322196068,-6.233203199607677,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0C5E02DAEE42235B6CFC">
+			<name>Denpasar Arah Timur-Utara</name>
+			<LookAt>
+				<longitude>106.8217241034196</longitude>
+				<latitude>-6.232709581115695</latitude>
+				<altitude>13.81579349279091</altitude>
+				<heading>188.0742924930442</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>79.47205380715786</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8217854407817,-6.232611034769436,0 106.8220136979878,-6.232824994390174,0 106.8219071561776,-6.232922140310845,0 106.8217066622101,-6.232697031864814,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0CB173010F42235D033C">
+			<name>Denpasar Arah Timur -Utara (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8217976416082</longitude>
+				<latitude>-6.232883611148237</latitude>
+				<altitude>14.00026095328407</altitude>
+				<heading>188.0742673878435</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>111.9365405943972</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8217884964121,-6.232610648913623,0 106.8220105634104,-6.232831742065263,0 106.8219054313,-6.232925898578142,0 106.8219331780268,-6.232956932795209,0 106.821950916681,-6.232940641403551,0 106.8218561567719,-6.232846014086687,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="07BAF3DA2142235DF390">
+			<name>Denpasar Arah Timur - Selatan</name>
+			<LookAt>
+				<longitude>106.8218291968211</longitude>
+				<latitude>-6.232854081040306</latitude>
+				<altitude>13.95912708175292</altitude>
+				<heading>188.0742749743741</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>111.3767899810591</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8221096192647,-6.232957392080493,0 106.822005811797,-6.232830883351374,0 106.8219098478212,-6.232913173946766,0 106.8217109468753,-6.232692087013417,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="036F735EB542235E9C58">
+			<name>Denpasar Arah Timur - Selatan (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8219592104039</longitude>
+				<latitude>-6.232908478164711</latitude>
+				<altitude>13.94361743266943</altitude>
+				<heading>188.0742638011848</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>92.00829001047168</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_1C3C8CBDD342B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8221065609544,-6.232956911499384,0 106.8220031043255,-6.232827769093757,0 106.8219027625598,-6.232922049652425,0 106.8219324928184,-6.232953916813166,0 106.8219481104958,-6.23294068009685,0 106.8218558913855,-6.232843696899795,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0612F29FC2422363E710">
+			<name>Denpasar Arah Barat - Utara ke halte timur (skenario 1)</name>
+			<LookAt>
+				<longitude>106.8216186648881</longitude>
+				<latitude>-6.233129613699206</latitude>
+				<altitude>14.19419366069722</altitude>
+				<heading>188.0743420056616</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>207.2111222058448</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8214704140354,-6.233125682338756,0 106.821572626457,-6.233236085342781,0 106.8219091621007,-6.232919677310708,0 106.8217105258182,-6.232691442560396,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0BA945918E422364C1D4">
+			<name>Denpasar Arah Barat - Utara ke halte timur (skenario 2)</name>
+			<LookAt>
+				<longitude>106.821599771849</longitude>
+				<latitude>-6.233139613880185</latitude>
+				<altitude>14.2031343333567</altitude>
+				<heading>188.0743418911242</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>181.0262177403456</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_01EDD385CD42B2F46E29</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8214610985411,-6.233130650664746,0 106.8215758461888,-6.233237721052605,0 106.8219042939723,-6.232930073512646,0 106.8219328488654,-6.232960177017474,0 106.821947680949,-6.232936085129547,0 106.8218570859258,-6.232841508557318,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0F1EBF6F90422365F81C">
+			<name>Denpasar Arah Barat - Selatan ke halte timur (skenario 1)</name>
+			<LookAt>
+				<longitude>106.8215866778666</longitude>
+				<latitude>-6.233022443924148</latitude>
+				<altitude>14.3038070821356</altitude>
+				<heading>188.074382280431</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>327.9607595359994</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8218339119835,-6.233511536113947,0 106.821571730784,-6.233233377407874,0 106.8219112419284,-6.232915606981535,0 106.8217182314913,-6.232696467100608,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0361F10F15422366B669">
+			<name>Denpasar Arah Barat - Selatan ke halte timur (skenario 2)</name>
+			<LookAt>
+				<longitude>106.8216423161802</longitude>
+				<latitude>-6.233192519841599</latitude>
+				<altitude>14.49972261732992</altitude>
+				<heading>188.0743657847596</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>293.070777536559</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_01EDD385CD42B2F46E29</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8218346602235,-6.233516020435879,0 106.821568491313,-6.233234665194414,0 106.8219062047285,-6.232917163515936,0 106.82193239171,-6.232959766308058,0 106.8219523228515,-6.232940868204601,0 106.8218598609051,-6.232846494300576,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="012D7979544266FC01A0">
+			<name>Denpasar Barat (Platform via tangga belakang)</name>
+			<LookAt>
+				<longitude>106.8217375003955</longitude>
+				<latitude>-6.23310306593896</latitude>
+				<altitude>14.10145643728056</altitude>
+				<heading>323.1573774630388</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>87.24544979083475</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8217375183566,-6.233206983412197,14.17975406297948</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="01E0F7FD924266FCB408">
+			<name>Denpasar Timur (Platform via tangga belakang)</name>
+			<LookAt>
+				<longitude>106.8218687110507</longitude>
+				<latitude>-6.232812485345844</latitude>
+				<altitude>14.08660571303063</altitude>
+				<heading>323.1573576906365</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>72.83756449522116</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8218531671784,-6.232848698955282,14.0154837244042</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="087912A3D24266FCF960">
+			<name>Denpasar Barat (Platform via ramp utama)</name>
+			<LookAt>
+				<longitude>106.8219690186759</longitude>
+				<latitude>-6.233377145834325</latitude>
+				<altitude>14.68794735284702</altitude>
+				<heading>323.157343991509</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>72.23622167983194</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.821935405532,-6.23341086177023,14.99893093482338</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0035D61AA3422375CF34">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Duri Kepa</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0EDCD6376E422373EDB7">
+			<name>Duri Kepa-Timur</name>
+			<LookAt>
+				<longitude>106.7685565840639</longitude>
+				<latitude>-6.185445561810184</latitude>
+				<altitude>9.76993029600472</altitude>
+				<heading>68.09464190797405</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>34.94662225787579</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7685592896006,-6.185437065599689,9.799697242725443</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0D364738934223757A01">
+			<name>Duri Kepa - Barat</name>
+			<LookAt>
+				<longitude>106.768369370942</longitude>
+				<latitude>-6.185384852458997</latitude>
+				<altitude>9.444075191617671</altitude>
+				<heading>280.5749145380669</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>53.94359110512596</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.768339064553,-6.185481344826886,8.335030552190306</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="07BE9527224223787EE7">
+			<name>Duri Kepa Timur</name>
+			<LookAt>
+				<longitude>106.7684422789004</longitude>
+				<latitude>-6.18547562115049</latitude>
+				<altitude>9.053906567928822</altitude>
+				<heading>137.0447527037579</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>116.8948317150353</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7685613415519,-6.18543954407674,0 106.7685655627445,-6.185482422432422,0 106.7685747665899,-6.185479626929382,0 106.7685714943796,-6.185432722873319,0 106.7684644517956,-6.185452424259555,0 106.7685057603727,-6.185709117366642,0 106.7685217856631,-6.185705317336343,0 106.7684296265397,-6.185264897937071,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0CC7314CE542237A59B0">
+			<name>Duri Kepa Barat</name>
+			<LookAt>
+				<longitude>106.7682018224594</longitude>
+				<latitude>-6.185382988144961</latitude>
+				<altitude>7.541210391367271</altitude>
+				<heading>187.1956932493413</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>106.0890176967223</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7683326204959,-6.185486454442338,0 106.7682728057746,-6.185195943149516,0 106.7682920523058,-6.185192487994928,0 106.7683479621964,-6.185483365306098,0 106.768453860679,-6.185455872202581,0 106.7685055334196,-6.185708865005058,0 106.7685227527863,-6.185706151490312,0 106.7684292350972,-6.185260665052643,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0599E97D5A4266F5B67F">
+			<name>Duri Kepa Platform</name>
+			<LookAt>
+				<longitude>106.7684498052105</longitude>
+				<latitude>-6.185347287917098</latitude>
+				<altitude>9.581247372847145</altitude>
+				<heading>137.0445739339083</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>85.37812332081559</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7684252664546,-6.185262245567789,9.182811959824537</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="08904DB8A942237E4CFC">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Gelanggang Remaja</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="09E2DADCB242237C7B6C">
+			<name>Gelanggang Remaja - Timur</name>
+			<LookAt>
+				<longitude>106.8680095613168</longitude>
+				<latitude>-6.235274329858995</latitude>
+				<altitude>21.02755058054494</altitude>
+				<heading>346.2211112976939</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>52.08993941872905</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8680121114098,-6.235254197789309,20.93588393757254</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="01B9990CC142237E0CE0">
+			<name>Gelanggang Remaja - Barat</name>
+			<LookAt>
+				<longitude>106.867810856531</longitude>
+				<latitude>-6.235551510095159</latitude>
+				<altitude>20.63624535901502</altitude>
+				<heading>343.8351253055199</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>55.73681878999197</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8678532671036,-6.23558659749387,20.3642419072131</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0274DED24742238229F8">
+			<name>Gelanggang Remaja - Barat</name>
+			<LookAt>
+				<longitude>106.867808481023</longitude>
+				<latitude>-6.235418280052778</latitude>
+				<altitude>20.58430774693269</altitude>
+				<heading>208.6160718164308</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>141.324716768213</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8678485851643,-6.235589513061369,0 106.8676849923166,-6.235231479800453,0 106.8677011586443,-6.235225813028085,0 106.8677552803232,-6.235345236085098,0 106.8678892376722,-6.235298586619463,0 106.8677807646722,-6.235035696631139,0 106.8677626721822,-6.235044748302803,0 106.8679072210601,-6.235396288174124,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="00EEB45F084223839718">
+			<name>Gelanggang Remaja Timur</name>
+			<LookAt>
+				<longitude>106.8679002684548</longitude>
+				<latitude>-6.235406518144186</latitude>
+				<altitude>20.02718342127302</altitude>
+				<heading>144.6800028541348</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>99.8671649805874</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8680164607733,-6.235257203845864,0 106.8680877779964,-6.23544554797189,0 106.8680757150381,-6.235448022594488,0 106.8680044675837,-6.235258673856193,0 106.8678895109196,-6.23530263423819,0 106.8677757851482,-6.235033971661179,0 106.8677571184034,-6.235043792065219,0 106.8679056541338,-6.235396570888076,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="01EAE0B78C4266F6171C">
+			<name>Gelanggang Remaja Platform</name>
+			<LookAt>
+				<longitude>106.8678253510632</longitude>
+				<latitude>-6.235411017878756</latitude>
+				<altitude>20.39449722168322</altitude>
+				<heading>208.6159861894568</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>81.20132290659059</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8679128277059,-6.235391719172621,20.05670067406352</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0C516BAA0142266D3337">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Jelambar</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0982C4B04942266AFF31">
+			<name>Jelambar - Selatan</name>
+			<LookAt>
+				<longitude>106.7869425914198</longitude>
+				<latitude>-6.166831247736821</latitude>
+				<altitude>1.001745564378378</altitude>
+				<heading>301.1914384144475</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>145.7444531901274</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7870827690613,-6.166910384099478,1.746105117195975</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BE0F34D4042266B7700">
+			<name>Jelambar - Utara</name>
+			<LookAt>
+				<longitude>106.787076537496</longitude>
+				<latitude>-6.166557372729374</latitude>
+				<altitude>1.063704251468272</altitude>
+				<heading>301.1914178071351</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>96.86749109944685</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7871691040911,-6.166456296134897,1.754169204390019</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0F7C1F438542266C5933">
+			<name>Jelambar Utara</name>
+			<LookAt>
+				<longitude>106.7868965204326</longitude>
+				<latitude>-6.16652327402022</latitude>
+				<altitude>1.203079478795093</altitude>
+				<heading>301.1914208207359</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>140.7944828276595</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7871668229093,-6.166447366957057,0 106.7868825795592,-6.166405812556791,0 106.7868406020803,-6.166632996867217,0 106.7871241991167,-6.16669344669747,0 106.7871287400007,-6.166673241605151,0 106.7866941061865,-6.166575516257189,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="07B522A77342266CEBAE">
+			<name>Jelambar Selatan</name>
+			<LookAt>
+				<longitude>106.7868502906945</longitude>
+				<latitude>-6.166696796227302</latitude>
+				<altitude>0.8800583536910889</altitude>
+				<heading>301.1914252507789</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>141.1174974411369</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7870828333992,-6.16690707383004,0 106.7867952457772,-6.166869156790487,0 106.78684048446,-6.166632904064679,0 106.7871254749817,-6.166691060422007,0 106.7871302941408,-6.166670429582569,0 106.7866926066287,-6.166574464460362,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0A72BF37584266F67683">
+			<name>Jelambar Platform</name>
+			<LookAt>
+				<longitude>106.7866590819828</longitude>
+				<latitude>-6.166527341960145</latitude>
+				<altitude>0.7409996992121637</altitude>
+				<heading>301.1913746218612</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>70.02706618005504</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7866948674489,-6.166579213205924,0.8043243439172554</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="06E088FB24422675A3D8">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Jembatan Besi</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="044E33228242266F9A1B">
+			<name>Jembatan Besi Timur - Utara</name>
+			<LookAt>
+				<longitude>106.7953297613216</longitude>
+				<latitude>-6.152360541321067</latitude>
+				<altitude>2.059607697086931</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>73.32292080901425</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.795286115857,-6.152297448568582,1.482150651216438</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="08A0AB8F5742267062A7">
+			<name>Jembatan Besi Timur -Selatan</name>
+			<LookAt>
+				<longitude>106.7952424738589</longitude>
+				<latitude>-6.152476311504762</latitude>
+				<altitude>2.25544570389042</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.2560155650463</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7953636910989,-6.152540793011378,3.157415034521969</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0916E21CC7422671AED8">
+			<name>Jembatan Besi Barat - Selatan</name>
+			<LookAt>
+				<longitude>106.7949359659883</longitude>
+				<latitude>-6.152454527410085</latitude>
+				<altitude>1.730123726725707</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>56.59930941176754</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.794935310706,-6.152549867016861,2.112345770989728</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0ACA072C2642267296EB">
+			<name>Jembatan Besi Barat - Utara</name>
+			<LookAt>
+				<longitude>106.7947560808041</longitude>
+				<latitude>-6.152342834341605</latitude>
+				<altitude>0.413456237425267</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>80.01100831947043</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7948240764779,-6.152307803150226,0.8800778418874255</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0B1093A33C422673D4D0">
+			<name>Jembatan Besi Timur -Selatan</name>
+			<LookAt>
+				<longitude>106.7951398184222</longitude>
+				<latitude>-6.152303434135206</latitude>
+				<altitude>1.157609439724931</altitude>
+				<heading>340.7403272532663</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>197.3651389322185</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7953592322889,-6.152531866949449,0 106.7953322243653,-6.152402805779685,0 106.7951070099745,-6.152408209402884,0 106.7949408190828,-6.152064704979593,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0D4341E73C422674527C">
+			<name>Jembatan Besi Timur -Utara</name>
+			<LookAt>
+				<longitude>106.7951270130526</longitude>
+				<latitude>-6.15211537964869</latitude>
+				<altitude>0.6861204941284726</altitude>
+				<heading>340.7403321759649</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>151.4358401897152</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7952829295836,-6.152292587870972,0 106.7953303710951,-6.152401130749362,0 106.7951083340174,-6.152407350226938,0 106.7949424471261,-6.152067993714885,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="00839B0DF4422674CEDC">
+			<name>Jembatan Besi Barat -Utara</name>
+			<LookAt>
+				<longitude>106.7950797930745</longitude>
+				<latitude>-6.152277969576956</latitude>
+				<altitude>1.060884463937959</altitude>
+				<heading>340.7403368120021</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>145.5452533124298</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7948228243679,-6.152302834290368,0 106.7948662087053,-6.152403914954164,0 106.7951092497234,-6.152407577991037,0 106.7949398487848,-6.152064881138783,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="085FFD6DBD42267538EC">
+			<name>Jembatan Besi Barat - Selatan</name>
+			<LookAt>
+				<longitude>106.7950797930585</longitude>
+				<latitude>-6.15227796958224</latitude>
+				<altitude>1.060884463937959</altitude>
+				<heading>340.7403368120021</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>145.5452533124298</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7949329287083,-6.152547197268091,0 106.7948669370306,-6.152404254592616,0 106.7951053218756,-6.152406579066475,0 106.7949400667267,-6.152067191131904,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="04BF53DCD94266F6CF84">
+			<name>Jembatan Besi Platform</name>
+			<LookAt>
+				<longitude>106.7949273323742</longitude>
+				<latitude>-6.152032117109847</latitude>
+				<altitude>1.443263321976944</altitude>
+				<heading>340.7400695319564</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>79.12911804703072</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7949409691713,-6.152069070532994,1.596081958692577</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="042553EB9D422681611F">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Jembatan Item</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="08D1640FDD422680B403">
+			<name>Entrance</name>
+			<LookAt>
+				<longitude>106.8551451306602</longitude>
+				<latitude>-6.130758431084874</latitude>
+				<altitude>0.7254948401281469</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>100.8960070273679</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8551149288163,-6.13068511322067,0.6703272363340629</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="025FD8DBAE42268114FC">
+			<name>Dist</name>
+			<LookAt>
+				<longitude>106.855142310775</longitude>
+				<latitude>-6.130790667210295</latitude>
+				<altitude>0.6771957574832022</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>134.2376558567776</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8551151893403,-6.130683320538067,0 106.8551485728297,-6.130862788789232,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0C2C9CA32B4266F71A91">
+			<name>Jembatan Item Platform</name>
+			<LookAt>
+				<longitude>106.8551417761115</longitude>
+				<latitude>-6.130805742151259</latitude>
+				<altitude>0.6664406256656408</altitude>
+				<heading>359.9824433985123</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>98.62990996036388</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8551513842106,-6.130872087638122,0.5910033780035318</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0F4138F217422681F841">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Jembatan Merah</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="041F9BC674422683E8DC">
+			<name>Jembatan Merah - Timur</name>
+			<LookAt>
+				<longitude>106.8343935650632</longitude>
+				<latitude>-6.14657326612842</latitude>
+				<altitude>1.062909547266786</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>61.45114581854614</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8344347178479,-6.14658301941701,0.9359535663277696</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0DDFBCA6AE422685AB91">
+			<name>Jembatan Merah - Barat</name>
+			<LookAt>
+				<longitude>106.8340799654233</longitude>
+				<latitude>-6.146450068479286</latitude>
+				<altitude>1.53665724215593</altitude>
+				<heading>217.7434859791085</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>79.47580857825415</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8341405069232,-6.146443933770326,1.647820522672006</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="09E8B6B4FB4226878419">
+			<name>Jembatan Merah - Timur</name>
+			<LookAt>
+				<longitude>106.8342747889611</longitude>
+				<latitude>-6.146483897965136</latitude>
+				<altitude>0.930808700885315</altitude>
+				<heading>1.920529293862264</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>141.9330012746104</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8344464055443,-6.146573911601847,0 106.8344345188584,-6.146900490175226,0 106.8344145430573,-6.146904387545066,0 106.8344333331861,-6.146599860449099,0 106.8342894819541,-6.146589713943887,0 106.8342951483853,-6.146322128508144,0 106.8342736819555,-6.14632029743488,0 106.8342630717225,-6.146701578941311,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0A7A3F1FC6422688D287">
+			<name>Jembatan Merah - Barat</name>
+			<LookAt>
+				<longitude>106.8341884020164</longitude>
+				<latitude>-6.146609831144752</latitude>
+				<altitude>2.163704634851129</altitude>
+				<heading>123.1378925135611</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>107.2651765650335</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8341429101617,-6.146446052700177,0 106.8341201168926,-6.146698663090087,0 106.8341347227914,-6.14669916115289,0 106.8341418707317,-6.146576653778975,0 106.8342895893378,-6.146588098717329,0 106.8342965970475,-6.146318477141728,0 106.8342753067286,-6.146317123066908,0 106.8342639538001,-6.14670092970429,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="08EB1BB9254266F77761">
+			<name>Jembatan Merah Platform</name>
+			<LookAt>
+				<longitude>106.8342598967933</longitude>
+				<latitude>-6.146713237884939</latitude>
+				<altitude>2.121262537505921</altitude>
+				<heading>1.920523446385443</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>84.17671245800194</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8342634926605,-6.146703601577247,2.163366818228234</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0428BCE7E542269FA401">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Juanda</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0F088F71CD42269BC0F4">
+			<name>Juanda Utara</name>
+			<LookAt>
+				<longitude>106.8305394082618</longitude>
+				<latitude>-6.16797970756907</latitude>
+				<altitude>1.96181680778077</altitude>
+				<heading>11.4540518733835</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>106.0753545018997</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8304626445114,-6.167889783597906,1.909677190980388</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0DBF2A81A942269D7B6F">
+			<name>Juanda Utara</name>
+			<LookAt>
+				<longitude>106.830462087667</longitude>
+				<latitude>-6.167940062457427</latitude>
+				<altitude>1.959549743184799</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>112.9982484770699</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8304603304763,-6.167878480859194,0 106.8304941713898,-6.167879762240624,0 106.8304937296924,-6.167859667788568,0 106.8304278338809,-6.167859726380153,0 106.8304314466117,-6.168132418878312,0 106.8301455287468,-6.168091339657265,0 106.8301423328885,-6.168064610956711,0 106.8303701186923,-6.16809506920296,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0156A50D0942269ECCF8">
+			<name>Juanda Selatan</name>
+			<LookAt>
+				<longitude>106.8303368107304</longitude>
+				<latitude>-6.168289298847251</latitude>
+				<altitude>2.73100073518296</altitude>
+				<heading>348.1631300894477</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>139.780231079676</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8304289024142,-6.168346846878188,2.644106701414859</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="00BE4A270042269F68C1">
+			<name>Juanda Selatan</name>
+			<LookAt>
+				<longitude>106.8303808807805</longitude>
+				<latitude>-6.168182442502904</latitude>
+				<altitude>2.506423358206342</altitude>
+				<heading>348.1631250181312</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>140.0047988398728</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8304277632336,-6.168341618197854,0 106.830420672874,-6.168421198499964,0 106.8303972677505,-6.168423294437593,0 106.8304315992508,-6.168132582513667,0 106.8301412675942,-6.168090297490602,0 106.8301420952194,-6.168061643374326,0 106.8303854474432,-6.168098461688824,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0C225B9A114266F7D9FC">
+			<name>Juanda Platform</name>
+			<LookAt>
+				<longitude>106.8303802815696</longitude>
+				<latitude>-6.168058261279099</latitude>
+				<altitude>2.097417955475318</altitude>
+				<heading>348.1634590586649</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>82.86247304150496</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8303865961077,-6.16810067353549,2.283786368144289</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0FF9EA0A594226A1FD11">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Kalideres (Dalam Terminal Kalideres</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0DC5F1FBC04226A16813">
+			<name>Entrance</name>
+			<LookAt>
+				<longitude>106.7055305220159</longitude>
+				<latitude>-6.154240544477158</latitude>
+				<altitude>4.32585963272436</altitude>
+				<heading>207.8672211148954</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00006016148441</gx:fovy>
+				<range>162.1953453645074</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.7057634638329,-6.154195900050914,5.175909075403364</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0BC7626EA64226A1DBEF">
+			<name>Dist</name>
+			<LookAt>
+				<longitude>106.705716384273</longitude>
+				<latitude>-6.154418812032975</latitude>
+				<altitude>5.107311613137478</altitude>
+				<heading>207.8671969589394</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00006016148441</gx:fovy>
+				<range>157.2107592573957</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.7057631311261,-6.154202309580104,0 106.7058589889465,-6.154206655790608,0 106.7059048797743,-6.154251701978338,0 106.705927414422,-6.154459879541528,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="03FF67F5B74266F82F9F">
+			<name>kalideres Platform</name>
+			<LookAt>
+				<longitude>106.7057998492275</longitude>
+				<latitude>-6.154403135518073</latitude>
+				<altitude>5.135104558068391</altitude>
+				<heading>207.8673347918556</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00006016130628</gx:fovy>
+				<range>99.5235686588785</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.705928818983,-6.154457078139695,5.570663284705</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0799DA13944228799B01">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Karet Sudirman</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="035DDCD88742286C6644">
+			<name>Karet Sudirman Barat (Lift)</name>
+			<LookAt>
+				<longitude>106.8193003817721</longitude>
+				<latitude>-6.212985362629111</latitude>
+				<altitude>10.55098908479803</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>97.99575925308091</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8192924405753,-6.213116186988211,11.23405245583439</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0155DE11D942287323FC">
+			<name>Karet Sudirman Barat - Lift</name>
+			<description><![CDATA[<div>Time compensation for lift</div>]]></description>
+			<LookAt>
+				<longitude>106.8198016283597</longitude>
+				<latitude>-6.212673879580159</latitude>
+				<altitude>11.65689612320055</altitude>
+				<heading>336.7109845703238</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>210.6106038815415</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_21B79A05D642B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8192860645283,-6.213109552097642,0 106.8193185926167,-6.213058658485419,0 106.8193772586252,-6.213040636066888,0 106.8194916927199,-6.213031000279661,0 106.8195807381984,-6.213063558006541,0 106.8196416887452,-6.213102539150776,0 106.8199751331729,-6.212571341123073,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0CC146445542286CA97B">
+			<name>Karet Sudirman Barat (Tangga)</name>
+			<LookAt>
+				<longitude>106.8194194012297</longitude>
+				<latitude>-6.212865773018347</latitude>
+				<altitude>8.671744528805919</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>83.02066595153521</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8194184433681,-6.212897832043267,9.526993870994021</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="095C2FF9EB42286F9C69">
+			<name>Karet Sudirman Timur - Tangga</name>
+			<LookAt>
+				<longitude>106.8198824994396</longitude>
+				<latitude>-6.212867714409017</latitude>
+				<altitude>11.95597305805092</altitude>
+				<heading>336.7110089311083</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>149.562869974252</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8198654777247,-6.213205485437524,0 106.8199189204706,-6.213132156140126,0 106.8199357583235,-6.2131448439621,0 106.8199341639148,-6.213159092791632,0 106.8199025181207,-6.213201667790111,0 106.8198891090461,-6.213221129957097,0 106.8198753413987,-6.213235666249736,0 106.8197386019483,-6.21314509196043,0 106.8196803586951,-6.213102043342551,0 106.8196517654504,-6.213084069028369,0 106.8199766385653,-6.212572274978927,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="06AB4951D04228705573">
+			<name>Karet Sudirman Timur - Lift</name>
+			<description><![CDATA[<div>Time Compensation for lift</div>]]></description>
+			<LookAt>
+				<longitude>106.8199039941062</longitude>
+				<latitude>-6.212581408435026</latitude>
+				<altitude>11.85059981176983</altitude>
+				<heading>336.7110023737329</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>139.201903620451</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_21B79A05D642B2F46E2C</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8197138214979,-6.213479049271986,0 106.8197392513127,-6.213413453095231,0 106.819752730059,-6.213321810011928,0 106.8197385623988,-6.213240217046383,0 106.8196968966391,-6.213154749744809,0 106.8196424414203,-6.213101545109841,0 106.8199759016129,-6.212572270055208,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="068B8803934228729323">
+			<name>Karet Sudirman Barat - Tangga</name>
+			<LookAt>
+				<longitude>106.8196840122644</longitude>
+				<latitude>-6.212746107918272</latitude>
+				<altitude>11.2380945830452</altitude>
+				<heading>336.7109990029253</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>209.5979050327151</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8194156893827,-6.212894579255964,0 106.8194616616496,-6.212829311494633,0 106.8194785409704,-6.212823458599741,0 106.8194827045474,-6.212841295223031,0 106.8194304354935,-6.212927444093185,0 106.819651387345,-6.21308651142202,0 106.8199742799856,-6.212574680951358,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="07A9AE3994422869A178">
+			<name>Karet Sudirman Timur (Tangga)</name>
+			<LookAt>
+				<longitude>106.8198301698175</longitude>
+				<latitude>-6.213233577054808</latitude>
+				<altitude>12.38666188586892</altitude>
+				<heading>132.6538982403636</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>80.43944624363577</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03185C861042B2F46E2B</styleUrl>
+			<Point>
+				<coordinates>106.8198664662204,-6.213208154331423,12.47568240779234</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0114DC53E642286B53A9">
+			<name>Karet Sudirman Timur (Lift)</name>
+			<description><![CDATA[<div>ada waktu lift. not sure ketinggiannya berapa.</div>]]></description>
+			<LookAt>
+				<longitude>106.8196643955628</longitude>
+				<latitude>-6.213293646169765</latitude>
+				<altitude>11.830701542814</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>109.036339175309</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03185C861042B2F46E2B</styleUrl>
+			<Point>
+				<coordinates>106.8197147969294,-6.213481435569502,11.87462202695587</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0FE84B2AE14266F88BC4">
+			<name>Karet Sudirman Platform</name>
+			<LookAt>
+				<longitude>106.8199819629082</longitude>
+				<latitude>-6.212529460136398</latitude>
+				<altitude>12.00047859550163</altitude>
+				<heading>336.7108449088979</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00000000021126</gx:fovy>
+				<range>88.36041400243631</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8199803131648,-6.212568792739886,12.05224786583919</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="09A195317842288699C0">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Kemayoran</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0DB5AAFDAC422885F1E4">
+			<name>Kemayoran Barat - Full Tangga</name>
+			<LookAt>
+				<longitude>106.8512672608621</longitude>
+				<latitude>-6.157982879155123</latitude>
+				<altitude>0.3081757369078253</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>80.99727891062685</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8510953933236,-6.157954399159192,0 106.8510777656693,-6.157877545650724,0 106.8510922206724,-6.157872564682904,0 106.8511099944635,-6.157968806786362,0 106.8513319058518,-6.157920488272532,0 106.8513151397071,-6.157845708556286,0 106.8513353902648,-6.157843956986986,0 106.8513786528095,-6.158109628914773,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="016ED3CC92422884DA9E">
+			<name>Kemayoran Timur</name>
+			<description><![CDATA[<div>Full tangga</div>]]></description>
+			<LookAt>
+				<longitude>106.8513859415251</longitude>
+				<latitude>-6.157992030084832</latitude>
+				<altitude>-0.006819836024507531</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>143.6470195136644</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_03185C861042B2F46E2B</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8516062919869,-6.157850599192714,0 106.851583015057,-6.157778886724858,0 106.8515668933794,-6.157782137574856,0 106.8515923278167,-6.157878895292862,0 106.8513324159798,-6.157921074461717,0 106.8513151772876,-6.157845778356304,0 106.8513351985435,-6.157843451438763,0 106.8513786906349,-6.158110147691797,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0CAF761B4942288385B0">
+			<name>Kemayoran Timur</name>
+			<LookAt>
+				<longitude>106.8513945553024</longitude>
+				<latitude>-6.157951157053381</latitude>
+				<altitude>-0.03755789360199824</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>156.5676851743592</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8515920901021,-6.157861790780674,0.03364373831461043</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="09730470FD4228830C43">
+			<name>Kemayoran Barat</name>
+			<LookAt>
+				<longitude>106.8509495538234</longitude>
+				<latitude>-6.15787297702186</latitude>
+				<altitude>0.6488986771318395</altitude>
+				<heading>226.499909431115</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>213.6957277771216</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8511062711568,-6.157950719602775,0.3992688319068116</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="039049B4A94266F900E3">
+			<name>Kemayoran Platform</name>
+			<LookAt>
+				<longitude>106.8513859005391</longitude>
+				<latitude>-6.158065723747111</latitude>
+				<altitude>0.03800478668965379</altitude>
+				<heading>359.9985662113843</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35.00000000000004</gx:fovy>
+				<range>81.45485107718741</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8513783114678,-6.158114776242898,0.09851199642471942</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0916F89EE042288A44CC">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Makasar</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0F075E337B42288AA0E9">
+			<name>Dist</name>
+			<LookAt>
+				<longitude>106.8810320294757</longitude>
+				<latitude>-6.290078868857018</latitude>
+				<altitude>28.08331044112114</altitude>
+				<heading>82.10439363697894</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.3876288813772</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8809456381997,-6.290112351106903,0 106.8811079355398,-6.290137548161956,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0EDCE351F0422889F363">
+			<name>Entrance Ramp</name>
+			<LookAt>
+				<longitude>106.8810320294757</longitude>
+				<latitude>-6.290078868857018</latitude>
+				<altitude>28.08331044112114</altitude>
+				<heading>82.10439363697894</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>119.3876288813772</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8809416412649,-6.290114315018831,27.18982643753723</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0F4134F15F4266F94E33">
+			<name>Makasar Platform</name>
+			<LookAt>
+				<longitude>106.8811307744406</longitude>
+				<latitude>-6.290117969792356</latitude>
+				<altitude>29.95033116318196</altitude>
+				<heading>82.10430348185474</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>74.72839305099116</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.881104231849,-6.290137639602032,30.03766991006454</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0F766B087F42288C8CB6">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Mambo</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0F8EDC481842288C0C9C">
+			<name>entrance ramp</name>
+			<LookAt>
+				<longitude>106.8927033161828</longitude>
+				<latitude>-6.110146505217061</latitude>
+				<altitude>0.961196519812324</altitude>
+				<heading>92.31576042927655</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>109.3147137324195</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8927072057039,-6.110134414666605,1.047881795330918</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0B8BAE46BE42288C6D04">
+			<name>Dist</name>
+			<LookAt>
+				<longitude>106.8927614299082</longitude>
+				<latitude>-6.110141218561504</latitude>
+				<altitude>0.8557992697772088</altitude>
+				<heading>92.31576042913194</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>143.4158229600507</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8927097668474,-6.110134095653266,0 106.8924625543225,-6.110125021751649,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="032F81B51F4266F9B650">
+			<name>Mambo Platform</name>
+			<LookAt>
+				<longitude>106.8924319832151</longitude>
+				<latitude>-6.110115924556816</latitude>
+				<altitude>1.335216773592549</altitude>
+				<heading>92.31578991397596</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>91.62802093217579</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8924604769756,-6.110125580616904,1.248302141129118</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0AFF5A90DE422891D4D8">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Mangga Dua Raya</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="0FC091AD8742288F9A18">
+			<name>Mangga Dua Raya - Selatan</name>
+			<LookAt>
+				<longitude>106.8173585297954</longitude>
+				<latitude>-6.137939030710418</latitude>
+				<altitude>-0.3696146156876634</altitude>
+				<heading>90.21067175758554</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>85.52806500547378</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8173521773513,-6.137949251286245,-0.3788123186439485</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0765263BC34228908744">
+			<name>Mangga Dua Raya - Utara</name>
+			<LookAt>
+				<longitude>106.8174765415265</longitude>
+				<latitude>-6.137567414804932</latitude>
+				<altitude>0.1883053535000379</altitude>
+				<heading>278.9685609445534</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>74.58655773170904</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8175487777992,-6.137506142362215,0.5141885061208828</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="03339205DC4228912480">
+			<name>MDR - Utara</name>
+			<LookAt>
+				<longitude>106.8177644175781</longitude>
+				<latitude>-6.137613604219724</latitude>
+				<altitude>-0.2016731428587115</altitude>
+				<heading>278.9685215825105</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>147.8857968285775</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8175454854524,-6.137505754690453,0 106.8173913339981,-6.137518009235384,0 106.8174130146921,-6.13767119785016,0 106.8178857405818,-6.13760541479209,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0A69439FEF4228919AA1">
+			<name>MDR - Selatan</name>
+			<LookAt>
+				<longitude>106.817544310514</longitude>
+				<latitude>-6.137745390370707</latitude>
+				<altitude>-0.2808409251534172</altitude>
+				<heading>278.9685432271337</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>147.9649599191907</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8173510865608,-6.13795365259632,0 106.817351652918,-6.137928228865971,0 106.817357756015,-6.137900811219113,0 106.817372856035,-6.137886390281456,0 106.8173956414068,-6.137874912230172,0 106.8174250352584,-6.137862155219767,0 106.817447301434,-6.137857558374636,0 106.8174310131027,-6.137765274171249,0 106.8174156854678,-6.137670729474092,0 106.8178864682682,-6.137605011545216,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="00CCAC87084266F9FB90">
+			<name>Mangga Dua Raya Platform</name>
+			<LookAt>
+				<longitude>106.8178386466584</longitude>
+				<latitude>-6.137615979326187</latitude>
+				<altitude>-0.2340970588596536</altitude>
+				<heading>278.9687516961383</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>147.9949749103616</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8178906165088,-6.137604426855929,-0.4472486602378212</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="044CF660D342289506C4">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Pasar Cempaka Putih</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="04ED2174FE4228932D33">
+			<name>PCP - Selatan</name>
+			<LookAt>
+				<longitude>106.8624144587626</longitude>
+				<latitude>-6.172463381937208</latitude>
+				<altitude>4.564392489273105</altitude>
+				<heading>359.999582320035</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>92.00676028891394</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8624144595891,-6.172575875829484,4.127306740227896</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0D83EC22A9422893DC1C">
+			<name>PCP - Utara</name>
+			<LookAt>
+				<longitude>106.862391814197</longitude>
+				<latitude>-6.172117607190908</latitude>
+				<altitude>5.647728388084252</altitude>
+				<heading>288.2176446407872</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>87.77724242494516</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8623979550039,-6.172132917857104,5.031732429557609</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0562614170422894D3A6">
+			<name>PCP - Utara</name>
+			<LookAt>
+				<longitude>106.862347554679</longitude>
+				<latitude>-6.17244299212594</latitude>
+				<altitude>5.150829138927002</altitude>
+				<heading>288.2176408489358</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>171.3673588151505</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.862390371099,-6.17213156087664,0 106.8622221107871,-6.1722052627012,0 106.8622941287127,-6.172382363868052,0 106.8620236089519,-6.172513254909203,0 106.8620325637887,-6.172534693576263,0 106.862407231516,-6.172357996710761,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0D74B046B14228947729">
+			<name>PCP - Selatan</name>
+			<LookAt>
+				<longitude>106.8623609994198</longitude>
+				<latitude>-6.172461170950399</latitude>
+				<altitude>4.963504104230159</altitude>
+				<heading>288.2176411410977</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>189.576526854562</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8624096206047,-6.172570792994918,0 106.8626656975523,-6.172453083835084,0 106.8626718674063,-6.172470622991597,0 106.8623814575618,-6.172604327988195,0 106.8622963661158,-6.172385434093803,0 106.8620246603545,-6.17251458024275,0 106.8620322610782,-6.172533541004697,0 106.8624062068185,-6.172357368236356,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="01519F29B14266FA5B26">
+			<name>Pasar Cempaka Putih Platform</name>
+			<LookAt>
+				<longitude>106.8623633749604</longitude>
+				<latitude>-6.172446184468412</latitude>
+				<altitude>5.077122821093642</altitude>
+				<heading>288.2176149250617</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>144.5047413443717</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.862411317023,-6.17235848002733,5.137589421931783</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Folder id="0D1ADC158C4228994754">
+		<ex:extension>base64;GgA</ex:extension>
+		<name>Halte Pasar Enjo</name>
+		<open>1</open>
+		<styleUrl>#__managed_style_11835137B042B2F46E28</styleUrl>
+		<Placemark id="098C66FB9042289911C8">
+			<name>Pasar Enjo - Utara</name>
+			<LookAt>
+				<longitude>106.8780208894335</longitude>
+				<latitude>-6.214734244247197</latitude>
+				<altitude>14.10171354679768</altitude>
+				<heading>0.008509292149428476</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>154.6801826040974</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8778516238618,-6.214749954078242,0 106.8778855277859,-6.214748431081114,0 106.8778875819091,-6.214762746716015,0 106.8778344888308,-6.214763557528052,0 106.8778438255379,-6.214885089634095,0 106.8783180650096,-6.214867730109146,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="0047C104FD42289846BE">
+			<name>Pasar Enjo - Selatan</name>
+			<LookAt>
+				<longitude>106.8784013759634</longitude>
+				<latitude>-6.215063758011379</latitude>
+				<altitude>14.7325727378954</altitude>
+				<heading>0.008509305657762707</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>157.3085687266939</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<LineString>
+				<coordinates>
+					106.8778493286832,-6.21501214531906,0 106.8778876281163,-6.215012775141567,0 106.8778879439099,-6.215000291768425,0 106.8778479330337,-6.214999516354181,0 106.8778432080667,-6.214883197905473,0 106.8783185447386,-6.214868466974052,0 
+				</coordinates>
+			</LineString>
+		</Placemark>
+		<Placemark id="011E338E9C422896DB78">
+			<name>Pasar Enjo - Utara</name>
+			<LookAt>
+				<longitude>106.8778423993831</longitude>
+				<latitude>-6.214789368345057</latitude>
+				<altitude>14.00025370321103</altitude>
+				<heading>0</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>69.23956088660817</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8778515573499,-6.214750274107017,13.92592306425859</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0C8C1C8D574228967C00">
+			<name>Pasar Enjo - Selatan</name>
+			<LookAt>
+				<longitude>106.8778431617454</longitude>
+				<latitude>-6.214926661212374</latitude>
+				<altitude>14.09056904008169</altitude>
+				<heading>227.5420524103184</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>69.14924357630298</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.877847435791,-6.215005798155233,14.00023128952181</coordinates>
+			</Point>
+		</Placemark>
+		<Placemark id="0C9C23C31E4266FABCD1">
+			<name>Pasar Enjo Platform</name>
+			<LookAt>
+				<longitude>106.8783798573574</longitude>
+				<latitude>-6.214841764189699</latitude>
+				<altitude>14.16488422258574</altitude>
+				<heading>0.008101653469600262</heading>
+				<tilt>0</tilt>
+				<gx:fovy>35</gx:fovy>
+				<range>94.33544846298902</range>
+				<altitudeMode>absolute</altitudeMode>
+			</LookAt>
+			<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+			<Point>
+				<coordinates>106.8783180156693,-6.214871946864463,14.34068109650629</coordinates>
+			</Point>
+		</Placemark>
+	</Folder>
+	<Placemark id="0F4EBA0F504266FD71F3">
+		<name>Denpasar Timur (Platform via ramp utama)</name>
+		<LookAt>
+			<longitude>106.8217002307833</longitude>
+			<latitude>-6.232669306715768</latitude>
+			<altitude>13.84903192585148</altitude>
+			<heading>323.1573642034739</heading>
+			<tilt>0</tilt>
+			<gx:fovy>35</gx:fovy>
+			<range>75.09614043123293</range>
+			<altitudeMode>absolute</altitudeMode>
+		</LookAt>
+		<styleUrl>#__managed_style_00F81146A442B2F46E28</styleUrl>
+		<Point>
+			<coordinates>106.8217107855185,-6.232698799165193,13.81673715239551</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

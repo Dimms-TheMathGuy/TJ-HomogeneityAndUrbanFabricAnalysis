@@ -1,0 +1,51 @@
+sheet,baris,id_atau_halte,jenis,isi
+Distance,40,E039 (Denpasar Barat),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,41,E040 (Denpasar Barat),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,42,E041 (Denpasar Barat),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,43,E042 (Denpasar Barat),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,44,E043 (Denpasar Barat),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,45,E044 (Denpasar Barat),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,46,E045 (Denpasar Barat),entrance_remark,gate_inferred=1; remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,47,E046 (Denpasar Barat),entrance_remark,"gate_inferred=1; remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,48,E047 (Denpasar Timur),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,49,E048 (Denpasar Timur),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,50,E049 (Denpasar Timur),entrance_remark,gate_inferred=1; remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,51,E050 (Denpasar Timur),entrance_remark,"gate_inferred=1; remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,52,E051 (Denpasar Timur),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,53,E052 (Denpasar Timur),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,54,E053 (Denpasar Timur),entrance_remark,remarks=Skenario 1 - via Ramp utama ke bawah
+Distance,55,E054 (Denpasar Timur),entrance_remark,"remarks=Skenario 2 - via Tangga belakang, langsung turun ke halte"
+Distance,62,E061 (Jembatan Besi),entrance_remark,gate_inferred=1
+Distance,64,E063 (Jembatan Besi),entrance_remark,gate_inferred=1
+Distance,65,E064 (Jembatan Besi),entrance_remark,gate_inferred=1
+Distance,68,E067 (Jembatan Merah),entrance_remark,gate_inferred=1
+Distance,69,E068 (Juanda),entrance_remark,gate_inferred=1; remarks=gate tertutup citra rel; col_S=jarak tidak diperhitungkan untuk lift
+Distance,70,E069 (Juanda),entrance_remark,gate_inferred=1; remarks=gate tertutup citra rel
+Distance,72,E071 (Karet),entrance_remark,remarks=jarak/ketinggian lift tidak dihitung
+Distance,74,E073 (Karet),entrance_remark,remarks=jarak/ketinggian lift tidak dihitung
+Distance,77,E076 (Kemayoran),entrance_remark,gate_inferred=1
+Distance,84,(legend/footer),sheet_legend,"{'E': 'same coordinate artinya same entrance (buat ngitung entrance unik)', 'I': 'True : Ketutupan pohon atau object lain (tidak terlihat di img view gate nya)'}"
+Ms_Platform,21,P020 (Cililitan),platform_method,"Inferred=1, Method=before centroid"
+Ms_Platform,22,P021 (Denpasar Arah Barat),platform_method,"Inferred=1, Method=sv_image"
+Ms_Platform,23,P022 (Denpasar Arah Timur),platform_method,"Inferred=1, Method=sv_image"
+Halte O-D,15,Tanjung Duren Arah Barat,stop_remark,col_Y=nanti masukkan lembaran sendiri
+Halte O-D,24,Gelanggang Remaja,stop_remark,Remarks=2 lane + 1 lane sepeda
+Halte O-D,26,Jembatan Besi,stop_remark,Remarks=3 lane + 1 lane sepeda
+Halte O-D,27,Jembatan Item,stop_remark,"Remarks=2 lane (jalur BRT gabung dengan jalur umum, karena tak ada jalur khusus BRT)"
+Halte O-D,29,Juanda,stop_remark,Remarks=3 lane + 1 lane sepeda
+Halte O-D,30,Kalideres,stop_remark,"road_pos=dalam terminal, side road"
+Halte O-D,32,Kemayoran,stop_remark,"Remarks=Konfigurasi 4 lane di jalan utama, lalu ada 2 lane di jalan sampingnya (terdapat pembatas). Lane BRT gabung jalan utama"
+Halte O-D,33,Makasar,stop_remark,"Remarks=BRT gabung dengan lane umum, tapi ada foto yang sepertinya menandakan pembangunan lane BRT"
+Halte O-D,34,Mambo,stop_remark,"Remarks=n_lanes inferred, there's no lane mark whatsoever"
+Halte O-D,38,(legend/footer),sheet_legend,"{'K': 'maksudnya connected to building itu kayak kebayoran lama, jorr, dll', 'M': 'Semua lane dihitung out of busway'}"
+Sheet1,23,(catatan),sheet1_note,=============== VIlly's ===================================
+Sheet1,28,(catatan),sheet1_note,Halte Petukangan D'Masiv               D Mall                         85.5      H286  <-- CEK MANUAL
+Sheet1,43,(catatan),sheet1_note,"sumber data dari Survey Kajian RUTJ UI, Diterima tanggal …..,"
+Sheet1,44,(catatan),sheet1_note,"Analisis hanya memastikan nama halte, dengan data nama halte yang ada di basis data survey."
+Sheet1,45,(catatan),sheet1_note,halte_id : id yang digenerate manual oleh digitizer untuk memudahkan pemetaan.
+Sheet1,46,(catatan),sheet1_note,skor : fitur sementara dari nilai fuzzy match setelah EDA.
+Sheet1,51,(catatan),sheet1_note,"dokumentasi tahap digitizer. Inferensi gate, street view, dan lain lain"
+KML (MRH Research.kml),0,Halte Karet Sudirman / Karet Sudirman Barat - Lift,kml_description,Time compensation for lift
+KML (MRH Research.kml),0,Halte Karet Sudirman / Karet Sudirman Timur - Lift,kml_description,Time Compensation for lift
+KML (MRH Research.kml),0,Halte Karet Sudirman / Karet Sudirman Timur (Lift),kml_description,ada waktu lift. not sure ketinggiannya berapa.
+KML (MRH Research.kml),0,Halte Kemayoran / Kemayoran Timur,kml_description,Full tangga

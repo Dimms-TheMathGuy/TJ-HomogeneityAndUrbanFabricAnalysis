@@ -1,0 +1,59 @@
+# ---------------------------------------------------------------
+# What goes into the repo:
+#   notebooks/*.ipynb, src/, config/, data/interim, data/processed,
+#   data/external, data/sample (anonymised AFC + RUJT samples),
+#   the two digitisation KML files in data/raw, outputs/, README files
+# What stays local:
+#   other raw data (AFC and RUJT are confidential), Python files that
+#   duplicate a notebook, docs / reports / research notes / paper drafts,
+#   all other .md
+# ---------------------------------------------------------------
+
+# raw data: confidential (AFC, RUJT) and third-party originals,
+# except the station digitisation made by the authors
+data/raw/*
+!data/raw/GoTo Research.kml
+!data/raw/MRH Research.kml
+
+# spreadsheets and tables: only aggregate / derived / sample folders are shared
+*.xlsx
+*.xls
+*.csv
+!data/interim/*.csv
+!data/interim/*.xlsx
+!data/processed/*.csv
+!data/processed/*.xlsx
+!data/external/**/*.csv
+!data/sample/*.csv
+!outputs/*.xlsx
+
+# Python exports that duplicate a notebook
+notebooks/*.py
+
+# local-only writing: docs, reports, research notes, paper drafts
+docs/
+reports/
+research_notes/
+*.docx
+*.pdf
+
+# all markdown is local-only except README files
+*.md
+!README.md
+
+# python / jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# editor / os / agents
+.DS_Store
+Thumbs.db
+.vscode/
+.claude/
+.~lock.*#
+
+# env
+.env

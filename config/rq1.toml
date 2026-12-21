@@ -1,0 +1,92 @@
+# RQ1 parameters, kept in one place. Decision numbers refer to the project decision log.
+
+[paths]
+afc_files   = "data/raw/AFC Datasets (May 2025)/data_*.csv"
+mapping_csv = "data/interim/stop_mapping_survey_afc.csv"
+out_dir     = "data/interim"
+
+[pairing]
+# Decision 27 item 5 / open decision C: which tap-in -> tap-out pairs count as zero duration
+#   "le_0s"             : tap-out at the same second or earlier (1 pair)
+#   "same_clock_minute" : tap-in and tap-out in the same clock minute (3,990 pairs)
+#   "under_60s"         : duration < 60 s (7,392 pairs)
+zero_duration = "le_0s"
+
+[time]
+# Decision 25b (trial): hour of a trip taken from "tap_in" (departure) or "tap_out" (arrival)
+hour_basis = "tap_in"
+# Decision 21: public holidays / cuti bersama (checked vs SKB 3 Menteri 2025), grouped with the weekend
+holidays = ["2025-05-01", "2025-05-12", "2025-05-13", "2025-05-29", "2025-05-30"]
+
+[stops]
+# Decision 28a (updated): "location" = 34 survey stops (directional codes merged), "code" = 37 AFC codes (Cililitan PGC1+PGC2, Denpasar, Tanjung Duren have 2 each)
+ranking_level = "location"
+
+[topsis]
+# Criteria K1-K4 (trial, 2026-11-27): K1 weekday mean/day, K2 weekend mean/day, K3 weekday AM peak mean/day, K4 weekday PM peak mean/day
+# Peak hours (hour of `time.hour_basis`): TRIAL placeholder from the AFC hourly profile (weekday peaks 06-07h and 17h)
+am_peak_hours = [6, 7, 8]
+pm_peak_hours = [16, 17, 18]
+weightings = ["equal", "entropy"]
+# Rush-hour ranges above confirmed by Pak Tory, 2026-11-29
+# Scope of O and D per stop (Decision 1 / Decision 33; supervisors disagree, both kept, main version not chosen):
+#   "internal" : only trips with both ends in the 34 stops (Pak Tory, 2026-11-27)
+#   "all"      : O = trips from the stop to any AFC stop, D = trips from any AFC stop to the stop (Pak Fabian, 2026-11-29)
+scopes = ["internal", "all"]
+
+[heatmap]
+# Decision 33: OD matrix "as it is" (34x34 internal, mean trips per day); weekday and weekend shown side by side
+day_groups = ["weekday", "weekend"]
+
+[cluster]
+# Decision 33 (trial): stops clustered on K1-K4 of O and D (8 features)
+#   "zscore" : raw K1-K4 standardised -> groups by how busy a stop is (volume)
+#   "share"  : K2/K1, K3/K1, K4/K1 for O and D (6 features, then standardised) -> groups by when a stop is busy (pattern)
+scalings = ["zscore", "share"]
+method   = "ward"        # hierarchical agglomerative clustering, Ward linkage (same family as Villyan's HAC) - trial
+k_range  = [2, 6]        # k values scored with the silhouette
+k_compare = 3            # also reported
+# 2026-11-29: chosen k per scaling ("best" = highest silhouette in k_range)
+k_chosen = { zscore = 3, share = "best" }
+
+[validation]
+# Decision 34 (2026-11-29): validation of the "share" (pattern) clustering, rule fixed BEFORE running
+# Null: column permutation of the ratio features (Hennig & Lin 2015 style calibrated silhouette: z = (obs - null mean) / null sd)
+# Stability: bootstrap of days (weekdays and weekend days resampled separately), per-cluster Jaccard (Hennig 2007 style) + ARI
+k_range     = [2, 4]
+B_null      = 999
+B_boot      = 500
+alpha       = 0.05       # k passes the null test if empirical p < alpha
+jaccard_min = 0.75       # k passes stability if the WORST cluster has mean Jaccard >= this
+seed        = 20261129
+# 2026-11-29: null for the decision rule = Gaussian copula (keeps the correlation between features and each
+# feature's observed distribution); column permutation kept only for comparison (too lenient, backlog item #13)
+null_model = "copula"
+
+[overlay]
+# Villyan's final urban fabric data (open data only, no AFC), copied from branch origin/data-final (see SOURCE.txt)
+villyan_dir   = "data/external/villyan_data_final"
+villyan_label = "A-G_5"      # Villyan README: label used for the OD overlay (1 = Karet, Rasuna Said, Senayan Bank DKI; 2 = other 31)
+rename        = { "Denpasar Arah Barat" = "Denpasar" }
+B_perm        = 5000         # permutations for Spearman p-values (same number as Villyan's overlay notebook)
+# POI variable in the overlay. Villyan v3 (2026-12): main setting = POI inside the 5-min isochrone,
+# poi_iso_log = log(1 + POIs per km2 of isochrone), from poi_overpass_5min.csv (same as her hac_urban_fabric_poi.ipynb §10).
+# "poi_5" = old setting: log(1 + POI count within 500 m buffer), from features_used.csv (comparison only).
+poi_var       = "poi_iso_log"
+
+[descriptive]
+# Decision 36 (trial, 2026-11-30, awaiting confirmation): descriptive analysis per layer (analysis step 5)
+# No pair is dropped. Pair-level consistency is reported per volume band (mean trips/day) instead of a minimum-volume cut.
+volume_bands   = ["0", "1", "5", "20", "inf"]   # band edges, left-closed: <1, 1-5, 5-20, >=20 (same as 02 §5)
+alpha          = 0.05      # dispersion test: pair counted "over-dispersed" (more day-to-day change than count noise) if p < alpha
+shape_min_mean = 5         # pairs used for the day-to-day residual shape check (below this, counts are too small to look bell-shaped)
+n_outliers     = 10        # largest |standardised residual| pair-days listed per day group
+
+[symmetry]
+# Analysis step 8 (trial, 2026-11-30, awaiting confirmation; Decision 37): Pak Tory's two symmetry cases
+# Peak windows = [topsis] am_peak_hours / pm_peak_hours (confirmed by Pak Tory 2026-11-29), hour = time.hour_basis
+B_sim   = 999        # simulations of the null (pooled matrices)
+B_daily = 199        # simulations per single day (29 days × windows, kept smaller for run time)
+B_ref   = 199        # simulations of the no-reciprocity reference (quasi-independence)
+alpha   = 0.05
+seed    = 20261130
