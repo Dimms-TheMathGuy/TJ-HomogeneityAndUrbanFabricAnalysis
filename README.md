@@ -15,6 +15,7 @@ data/
   processed/    cleaned spatial layers (TransJakarta routes, WGS84)
   sample/       anonymised samples of the AFC and RUJT data (see data/sample/README.md)
 notebooks/      analysis notebooks (see below)
+urban_fabric/   code of the urban fabric part, with its own README
 outputs/        figures and aggregate result tables
 ```
 

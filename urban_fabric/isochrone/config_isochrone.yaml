@@ -1,0 +1,59 @@
+input:
+  entrance_geojson: ../../data/interim/digitized_paths_and_points_kml.geojson
+  platform_csv: ../../data/interim/digitized_platforms_corrected.csv
+
+output:
+  dir: out_isochrone
+  gpkg: isochrone.gpkg
+  summary_csv: isochrone_summary.csv
+
+crs:
+  metric_epsg: 32748  # WGS 84 / UTM zone 48S
+
+network:
+  source: osmnx
+  graphml_path: cache/jakarta_walk.graphml
+  network_type: walk
+  requests_timeout: 600  # seconds
+  bbox_margin_m: 500
+  drop_highway_types: [busway, bus_stop]
+  drop_service: [Transjakarta]  # bus links tagged highway=service
+  pbf_network_type: all_custom  # all_custom (with private roads) | walking
+  private_policy: keep  # keep | drop | residential_only
+  private_access_values: [private, "no"]
+  private_allowed_highway: [residential, living_street, service]
+
+walk:
+  speed_kmh: 4.8
+  thresholds_min: [5, 10, 15]
+
+entrance:
+  offset_modes: [no_offset]  # no_offset starts at the exit, with_offset at the platform
+  per_entrance: true  # also one isochrone per exit
+  lift_extra_m: 0  # with_offset only
+  include_gate_inferred: true  # exits whose gate is not visible on the imagery
+  denpasar_scenario: "Skenario 1"  # layout of Denpasar, as written in the column remarks
+  exclude_stops: []
+  add_snap_cost: true  # the distance from exit to network counts as walking
+  snap_warn_m: 50
+  qc_max_entrance_platform_m: 300  # skip a stop if an exit is farther from its platform
+
+polygon:
+  enabled: true
+  hull_method: concave_hull_alpha  # concave_hull_alpha | concave_hull_knn | convex_hull | buffer
+  max_edge_m: 250
+  hull_ratio: null  # GEOS ratio, replaces max_edge_m if set
+  point_step_m: 10
+  line_buffer_m: 5  # width of dead ends outside the hull
+  fill_holes: true
+  fill_holes_max_m2: null  # null fills all holes
+  close_slits: true  # close the gap left by the barrier cut where both sides are reached
+  barriers:
+    enabled: true
+    pbf: java-261111.osm.pbf
+    cache: cache/barriers_v2.gpkg  # created on the first run
+    exclude_bridge_tunnel: true
+    tags:
+      railway: [rail, light_rail, subway, narrow_gauge]
+      highway: [motorway, motorway_link]
+      waterway: [river, canal]

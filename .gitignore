@@ -15,6 +15,17 @@ data/raw/*
 !data/raw/GoTo Research.kml
 !data/raw/MRH Research.kml
 
+# urban fabric: open input data and generated files
+urban_fabric/data/poi/
+urban_fabric/data/raw/*.geojson
+urban_fabric/density/data/
+urban_fabric/isochrone/cache/
+urban_fabric/**/out/
+urban_fabric/**/out_isochrone/
+*.osm.pbf
+*.gpkg
+.ruff_cache/
+
 # spreadsheets and tables: only aggregate / derived / sample folders are shared
 *.xlsx
 *.xls

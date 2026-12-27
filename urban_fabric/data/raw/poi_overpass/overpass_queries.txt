@@ -1,0 +1,485 @@
+// Overpass queries for the POIs within 500 m of the station platforms, one query per station.
+// Run each query on https://overpass-turbo.eu and save the GeoJSON export in data/poi/ under the
+// name in its header. Exports used in the paper: 27 Nov 2026.
+//
+// Stations with two platforms have one query. With two coordinate pairs, "around" selects 500 m
+// around the line between the platforms.
+// Bus stations are limited to names with "terminal", because BRT stops have the same tag.
+// The school level cannot be queried reliably, so primary schools are removed in
+// density/cvt_poi_overpass.ipynb.
+
+// ===== P001_Pasar Rumput.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.207135,106.841136);
+  nwr["building"="office"](around:500,-6.207135,106.841136);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.207135,106.841136);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.207135,106.841136);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.207135,106.841136);
+  nwr["healthcare"="hospital"](around:500,-6.207135,106.841136);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.207135,106.841136);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.207135,106.841136);
+);
+out center tags;
+
+// ===== P002_Pedongkelan.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.168005,106.882516);
+  nwr["building"="office"](around:500,-6.168005,106.882516);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.168005,106.882516);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.168005,106.882516);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.168005,106.882516);
+  nwr["healthcare"="hospital"](around:500,-6.168005,106.882516);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.168005,106.882516);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.168005,106.882516);
+);
+out center tags;
+
+// ===== P003_Penjaringan.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.126349,106.792028);
+  nwr["building"="office"](around:500,-6.126349,106.792028);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.126349,106.792028);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.126349,106.792028);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.126349,106.792028);
+  nwr["healthcare"="hospital"](around:500,-6.126349,106.792028);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.126349,106.792028);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.126349,106.792028);
+);
+out center tags;
+
+// ===== P004_Permata Hijau.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.221419,106.783195);
+  nwr["building"="office"](around:500,-6.221419,106.783195);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.221419,106.783195);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.221419,106.783195);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.221419,106.783195);
+  nwr["healthcare"="hospital"](around:500,-6.221419,106.783195);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.221419,106.783195);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.221419,106.783195);
+);
+out center tags;
+
+// ===== P005_P006_Petukangan D'Masiv.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["building"="office"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["healthcare"="hospital"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.236416,106.747466,-6.236494,106.748015);
+);
+out center tags;
+
+// ===== P007_Pulo Nangka.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.154626,106.738171);
+  nwr["building"="office"](around:500,-6.154626,106.738171);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.154626,106.738171);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.154626,106.738171);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.154626,106.738171);
+  nwr["healthcare"="hospital"](around:500,-6.154626,106.738171);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.154626,106.738171);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.154626,106.738171);
+);
+out center tags;
+
+// ===== P008_Rasuna Said.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.221533,106.832217);
+  nwr["building"="office"](around:500,-6.221533,106.832217);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.221533,106.832217);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.221533,106.832217);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.221533,106.832217);
+  nwr["healthcare"="hospital"](around:500,-6.221533,106.832217);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.221533,106.832217);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.221533,106.832217);
+);
+out center tags;
+
+// ===== P009_Rawamangun.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.192894,106.880225);
+  nwr["building"="office"](around:500,-6.192894,106.880225);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.192894,106.880225);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.192894,106.880225);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.192894,106.880225);
+  nwr["healthcare"="hospital"](around:500,-6.192894,106.880225);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.192894,106.880225);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.192894,106.880225);
+);
+out center tags;
+
+// ===== P010_Salemba.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.193517,106.848978);
+  nwr["building"="office"](around:500,-6.193517,106.848978);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.193517,106.848978);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.193517,106.848978);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.193517,106.848978);
+  nwr["healthcare"="hospital"](around:500,-6.193517,106.848978);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.193517,106.848978);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.193517,106.848978);
+);
+out center tags;
+
+// ===== P011_Senayan Bank DKI.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.224257,106.805754);
+  nwr["building"="office"](around:500,-6.224257,106.805754);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.224257,106.805754);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.224257,106.805754);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.224257,106.805754);
+  nwr["healthcare"="hospital"](around:500,-6.224257,106.805754);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.224257,106.805754);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.224257,106.805754);
+);
+out center tags;
+
+// ===== P012_Simpang Ragunan Ar-Raudhah.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.294569,106.822148);
+  nwr["building"="office"](around:500,-6.294569,106.822148);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.294569,106.822148);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.294569,106.822148);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.294569,106.822148);
+  nwr["healthcare"="hospital"](around:500,-6.294569,106.822148);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.294569,106.822148);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.294569,106.822148);
+);
+out center tags;
+
+// ===== P013_Sunter Kelapa Gading.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.142753,106.890657);
+  nwr["building"="office"](around:500,-6.142753,106.890657);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.142753,106.890657);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.142753,106.890657);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.142753,106.890657);
+  nwr["healthcare"="hospital"](around:500,-6.142753,106.890657);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.142753,106.890657);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.142753,106.890657);
+);
+out center tags;
+
+// ===== P014_P015_Tanjung Duren.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["building"="office"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["healthcare"="hospital"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.175851,106.793113,-6.175499,106.792191);
+);
+out center tags;
+
+// ===== P016_Tarakan.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.171145,106.810175);
+  nwr["building"="office"](around:500,-6.171145,106.810175);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.171145,106.810175);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.171145,106.810175);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.171145,106.810175);
+  nwr["healthcare"="hospital"](around:500,-6.171145,106.810175);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.171145,106.810175);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.171145,106.810175);
+);
+out center tags;
+
+// ===== P017_Underpass Lebak Bulus.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.286866,106.779891);
+  nwr["building"="office"](around:500,-6.286866,106.779891);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.286866,106.779891);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.286866,106.779891);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.286866,106.779891);
+  nwr["healthcare"="hospital"](around:500,-6.286866,106.779891);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.286866,106.779891);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.286866,106.779891);
+);
+out center tags;
+
+// ===== P018_Walikota Jakarta Timur.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.212525,106.945293);
+  nwr["building"="office"](around:500,-6.212525,106.945293);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.212525,106.945293);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.212525,106.945293);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.212525,106.945293);
+  nwr["healthcare"="hospital"](around:500,-6.212525,106.945293);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.212525,106.945293);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.212525,106.945293);
+);
+out center tags;
+
+// ===== P019_Warung Jati.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.262394,106.829815);
+  nwr["building"="office"](around:500,-6.262394,106.829815);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.262394,106.829815);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.262394,106.829815);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.262394,106.829815);
+  nwr["healthcare"="hospital"](around:500,-6.262394,106.829815);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.262394,106.829815);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.262394,106.829815);
+);
+out center tags;
+
+// ===== P020_Cililitan.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.262416,106.866394);
+  nwr["building"="office"](around:500,-6.262416,106.866394);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.262416,106.866394);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.262416,106.866394);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.262416,106.866394);
+  nwr["healthcare"="hospital"](around:500,-6.262416,106.866394);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.262416,106.866394);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.262416,106.866394);
+);
+out center tags;
+
+// ===== P021_P022_Denpasar.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["building"="office"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["healthcare"="hospital"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.233411,106.821935,-6.232699,106.821711);
+);
+out center tags;
+
+// ===== P023_Duri Kepa.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.185262,106.768425);
+  nwr["building"="office"](around:500,-6.185262,106.768425);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.185262,106.768425);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.185262,106.768425);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.185262,106.768425);
+  nwr["healthcare"="hospital"](around:500,-6.185262,106.768425);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.185262,106.768425);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.185262,106.768425);
+);
+out center tags;
+
+// ===== P024_Gelanggang Remaja.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.235392,106.867913);
+  nwr["building"="office"](around:500,-6.235392,106.867913);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.235392,106.867913);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.235392,106.867913);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.235392,106.867913);
+  nwr["healthcare"="hospital"](around:500,-6.235392,106.867913);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.235392,106.867913);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.235392,106.867913);
+);
+out center tags;
+
+// ===== P025_Jelambar.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.166579,106.786695);
+  nwr["building"="office"](around:500,-6.166579,106.786695);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.166579,106.786695);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.166579,106.786695);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.166579,106.786695);
+  nwr["healthcare"="hospital"](around:500,-6.166579,106.786695);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.166579,106.786695);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.166579,106.786695);
+);
+out center tags;
+
+// ===== P026_Jembatan Besi.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.152069,106.794941);
+  nwr["building"="office"](around:500,-6.152069,106.794941);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.152069,106.794941);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.152069,106.794941);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.152069,106.794941);
+  nwr["healthcare"="hospital"](around:500,-6.152069,106.794941);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.152069,106.794941);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.152069,106.794941);
+);
+out center tags;
+
+// ===== P027_Jembatan Item.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.130872,106.855151);
+  nwr["building"="office"](around:500,-6.130872,106.855151);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.130872,106.855151);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.130872,106.855151);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.130872,106.855151);
+  nwr["healthcare"="hospital"](around:500,-6.130872,106.855151);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.130872,106.855151);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.130872,106.855151);
+);
+out center tags;
+
+// ===== P028_Jembatan Merah.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.146704,106.834263);
+  nwr["building"="office"](around:500,-6.146704,106.834263);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.146704,106.834263);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.146704,106.834263);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.146704,106.834263);
+  nwr["healthcare"="hospital"](around:500,-6.146704,106.834263);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.146704,106.834263);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.146704,106.834263);
+);
+out center tags;
+
+// ===== P029_Juanda.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.168101,106.830387);
+  nwr["building"="office"](around:500,-6.168101,106.830387);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.168101,106.830387);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.168101,106.830387);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.168101,106.830387);
+  nwr["healthcare"="hospital"](around:500,-6.168101,106.830387);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.168101,106.830387);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.168101,106.830387);
+);
+out center tags;
+
+// ===== P030_Kalideres.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.154457,106.705929);
+  nwr["building"="office"](around:500,-6.154457,106.705929);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.154457,106.705929);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.154457,106.705929);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.154457,106.705929);
+  nwr["healthcare"="hospital"](around:500,-6.154457,106.705929);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.154457,106.705929);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.154457,106.705929);
+);
+out center tags;
+
+// ===== P031_Karet.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.212569,106.819980);
+  nwr["building"="office"](around:500,-6.212569,106.819980);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.212569,106.819980);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.212569,106.819980);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.212569,106.819980);
+  nwr["healthcare"="hospital"](around:500,-6.212569,106.819980);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.212569,106.819980);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.212569,106.819980);
+);
+out center tags;
+
+// ===== P032_Kemayoran.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.158115,106.851378);
+  nwr["building"="office"](around:500,-6.158115,106.851378);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.158115,106.851378);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.158115,106.851378);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.158115,106.851378);
+  nwr["healthcare"="hospital"](around:500,-6.158115,106.851378);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.158115,106.851378);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.158115,106.851378);
+);
+out center tags;
+
+// ===== P033_Makasar.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.290138,106.881104);
+  nwr["building"="office"](around:500,-6.290138,106.881104);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.290138,106.881104);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.290138,106.881104);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.290138,106.881104);
+  nwr["healthcare"="hospital"](around:500,-6.290138,106.881104);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.290138,106.881104);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.290138,106.881104);
+);
+out center tags;
+
+// ===== P034_Mambo.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.110126,106.892460);
+  nwr["building"="office"](around:500,-6.110126,106.892460);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.110126,106.892460);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.110126,106.892460);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.110126,106.892460);
+  nwr["healthcare"="hospital"](around:500,-6.110126,106.892460);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.110126,106.892460);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.110126,106.892460);
+);
+out center tags;
+
+// ===== P035_Mangga Dua Raya.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.137604,106.817891);
+  nwr["building"="office"](around:500,-6.137604,106.817891);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.137604,106.817891);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.137604,106.817891);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.137604,106.817891);
+  nwr["healthcare"="hospital"](around:500,-6.137604,106.817891);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.137604,106.817891);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.137604,106.817891);
+);
+out center tags;
+
+// ===== P036_Pasar Cempaka Putih.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.172358,106.862411);
+  nwr["building"="office"](around:500,-6.172358,106.862411);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.172358,106.862411);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.172358,106.862411);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.172358,106.862411);
+  nwr["healthcare"="hospital"](around:500,-6.172358,106.862411);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.172358,106.862411);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.172358,106.862411);
+);
+out center tags;
+
+// ===== P037_Pasar Enjo.geojson =====
+[out:json][timeout:90];
+(
+  nwr["office"](around:500,-6.214872,106.878318);
+  nwr["building"="office"](around:500,-6.214872,106.878318);
+  nwr["shop"~"^(mall|department_store)$"](around:500,-6.214872,106.878318);
+  nwr["amenity"~"^(school|university|college)$"](around:500,-6.214872,106.878318);
+  nwr["amenity"~"^(hospital|clinic)$"](around:500,-6.214872,106.878318);
+  nwr["healthcare"="hospital"](around:500,-6.214872,106.878318);
+  nwr["amenity"="bus_station"]["name"~"[Tt]erminal"](around:500,-6.214872,106.878318);
+  nwr["railway"~"^(station|halt)$"](around:500,-6.214872,106.878318);
+);
+out center tags;
