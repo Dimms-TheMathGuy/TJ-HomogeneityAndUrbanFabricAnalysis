@@ -1,6 +1,11 @@
-# TJTopoEntropy
+# Station-Level Demand Heterogeneity and Walkable Urban Fabric Analysis of TransJakarta BRT
 
 Station-level demand and walkable urban fabric of 34 TransJakarta BRT stations. Trips are built from one month of AFC tap records (May 2025), described per station, and overlaid with urban fabric indicators measured inside walking isochrones.
+
+| Part | Question | Where |
+|---|---|---|
+| Demand (RQ1) and overlay | how the trips of the stations differ, and how this relates to their surroundings | `notebooks/`, `src/`, `config/` |
+| Urban fabric (RQ2) | what lies within walking distance of the stations, and whether they form distinct types | [`urban_fabric/`](urban_fabric) |
 
 ## Repository layout
 
@@ -38,6 +43,17 @@ outputs/        figures and aggregate result tables
 | `make_samples.py` | Builds the anonymised samples in `data/sample/` |
 | `plot_rq2_urban_fabric.py` | Urban fabric figure in `outputs/` |
 | `explore_halte_types.py`, `find_halte_codes.py` | Read-only checks of the official stop GeoJSON and workbooks |
+
+## Urban fabric
+
+| Folder in `urban_fabric/` | Content |
+|---|---|
+| `isochrone/` | Walking isochrones of 5, 10 and 15 minutes from the station exits, and their robustness checks |
+| `density/` | Street, building and POI indicators inside the isochrones |
+| `clustering/` | Clusters with a stability and a null-model check, and PCA |
+| `figures/` | Figs. 1, 3 and 4 of the paper |
+
+This part uses open data only (OpenStreetMap, Google Open Buildings) and the digitised stations in `data/interim/`. [`urban_fabric/README.md`](urban_fabric/README.md) gives the setup, the run order and the script behind each result.
 
 ## Data availability
 
