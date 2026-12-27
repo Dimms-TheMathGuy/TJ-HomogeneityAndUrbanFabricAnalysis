@@ -6,7 +6,8 @@ import geopandas as gpd
 import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
-INTERIM = ROOT / "data/interim"
+SHARED_DATA = ROOT.parent / "data"  # digitized stations and routes, also used by notebooks/
+INTERIM = SHARED_DATA / "interim"
 ISO_GPKG = ROOT / "isochrone/out_isochrone/isochrone.gpkg"
 CRS_M = 32748  # WGS 84 / UTM zone 48S
 THRESHOLDS = [5, 10, 15]  # minutes

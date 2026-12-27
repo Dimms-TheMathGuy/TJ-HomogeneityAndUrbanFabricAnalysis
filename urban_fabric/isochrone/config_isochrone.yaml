@@ -1,6 +1,6 @@
 input:
-  entrance_geojson: ../data/interim/digitized_paths_and_points_kml.geojson
-  platform_csv: ../data/interim/digitized_platforms_corrected.csv
+  entrance_geojson: ../../data/interim/digitized_paths_and_points_kml.geojson
+  platform_csv: ../../data/interim/digitized_platforms_corrected.csv
 
 output:
   dir: out_isochrone

@@ -20,6 +20,7 @@ from style import ROOT, label_stations, north_arrow, save, scale_bar
 
 from common.stations import (
     CRS_M,
+    SHARED_DATA,
     load_isochrones,
     load_kelurahan,
     load_reached_edges,
@@ -36,7 +37,7 @@ M_PER_MIN = 80
 
 def load_corridors() -> gpd.GeoDataFrame:
     """BRT corridors 1 to 14, from the route geometries published by TransJakarta."""
-    routes = gpd.read_file(ROOT / "data/processed/routes_wgs84.geojson").to_crs(CRS_M)
+    routes = gpd.read_file(SHARED_DATA / "processed/routes_wgs84.geojson").to_crs(CRS_M)
     numbers = [str(i) for i in range(1, 15)]
     routes = routes[(routes.route_type == "BRT") & routes.route_code.isin(numbers)]
     return routes.sort_values("route_code", key=lambda s: s.astype(int))

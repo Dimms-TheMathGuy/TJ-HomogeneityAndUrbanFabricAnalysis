@@ -1,6 +1,5 @@
 [tool.ruff]
 line-length = 100
-extend-exclude = ["notebooks", "src"]
 
 [tool.ruff.lint]
 select = ["E", "F", "W", "I", "B"]

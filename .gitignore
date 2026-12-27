@@ -14,14 +14,14 @@
 data/raw/*
 !data/raw/GoTo Research.kml
 !data/raw/MRH Research.kml
-!data/raw/poi_overpass/
 
-# urban fabric part: open input data and generated files (see data/README.md)
-data/poi/
-density/data/
-isochrone/cache/
-**/out/
-**/out_isochrone/
+# urban fabric: open input data and generated files
+urban_fabric/data/poi/
+urban_fabric/data/raw/*.geojson
+urban_fabric/density/data/
+urban_fabric/isochrone/cache/
+urban_fabric/**/out/
+urban_fabric/**/out_isochrone/
 *.osm.pbf
 *.gpkg
 .ruff_cache/
