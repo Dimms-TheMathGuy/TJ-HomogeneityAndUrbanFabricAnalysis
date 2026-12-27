@@ -1,0 +1,14 @@
+[tool.ruff]
+line-length = 100
+extend-exclude = ["notebooks", "src"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
+ignore = ["B905", "E501", "E741"]
+
+[tool.ruff.lint.per-file-ignores]
+"*.ipynb" = ["E402"]
+"**/knn_hull_city2graph.py" = ["ALL"]
+
+[tool.ruff.format]
+exclude = ["**/knn_hull_city2graph.py"]  # third-party code, kept as published

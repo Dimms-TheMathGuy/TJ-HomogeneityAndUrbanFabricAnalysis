@@ -1,0 +1,17 @@
+duckdb
+geopandas>=1.0
+ipykernel
+jupyter
+matplotlib>=3.8
+networkx
+numpy
+openpyxl
+osmium
+osmnx>=2.0
+pandas>=2.2
+pyogrio
+pyrosm
+pyyaml
+scikit-learn
+scipy
+shapely>=2.1

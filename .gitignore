@@ -14,6 +14,17 @@
 data/raw/*
 !data/raw/GoTo Research.kml
 !data/raw/MRH Research.kml
+!data/raw/poi_overpass/
+
+# urban fabric part: open input data and generated files (see data/README.md)
+data/poi/
+density/data/
+isochrone/cache/
+**/out/
+**/out_isochrone/
+*.osm.pbf
+*.gpkg
+.ruff_cache/
 
 # spreadsheets and tables: only aggregate / derived / sample folders are shared
 *.xlsx
