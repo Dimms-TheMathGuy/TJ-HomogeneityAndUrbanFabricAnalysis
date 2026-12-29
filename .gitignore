@@ -47,6 +47,7 @@ reports/
 research_notes/
 *.docx
 *.pdf
+!paper_figures/*.pdf
 
 # all markdown is local-only except README files
 *.md

@@ -21,6 +21,7 @@ data/
   sample/       anonymised samples of the AFC and RUJT data (see data/sample/README.md)
 notebooks/      analysis notebooks (see below)
 urban_fabric/   code of the urban fabric part, with its own README
+paper_figures/  Figs. 1 to 5 of the paper in high resolution
 outputs/        figures and aggregate result tables
 ```
 
